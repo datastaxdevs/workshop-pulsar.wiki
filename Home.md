@@ -7,7 +7,7 @@ During the workshop we will run different labs without needs for you to install 
 
 ## Introduction to Apache Pulsar
 
-![](https://pulsar.apache.org/img/pulsar.svg)
+<img src="https://pulsar.apache.org/img/pulsar.svg" width="300" />
 
 As describe in the [website](https://pulsar.apache.org) **Apache Pulsar™** is a cloud-native, distributed messaging and streaming platform originally created at Yahoo! and now a top-level Apache Software Foundation project.
 
@@ -16,6 +16,8 @@ During this first [lab] you will install the Apache Pulsar from the tarball, cre
 To do it we will use KATACODA 
 
 https://www.katacoda.com/datastax/courses/pulsar
+
+[Documentation](https://pulsar.apache.org/docs/en/standalone)
 
 
 
