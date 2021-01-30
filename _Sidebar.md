@@ -1,20 +1,21 @@
-**[🏠 Home](https://github.com/DataStax-Academy/workshop-pulsar/wiki)**
-- [Housekeeping](https://github.com/clun/astra-sdk-java/wiki#introduction)
-- [Installation](https://github.com/clun/astra-sdk-java/wiki#install-sdk)
+**1. [🏠 Home](https://github.com/DataStax-Academy/workshop-pulsar/wiki)**
+1a. [Housekeeping](https://github.com/clun/astra-sdk-java/wiki#introduction)
+1b. [Intro to Pulsar](https://github.com/clun/astra-sdk-java/wiki#install-sdk)
 
-**📄 [Kesque](https://github.com/clun/astra-sdk-java/wiki/Document-API)**
-1. [Pulsar concepts](https://github.com/clun/astra-sdk-java/wiki/Document-API#client-initialisation)
-2. [Producer and consumer](https://github.com/clun/astra-sdk-java/wiki/Document-API#working-with-namespaces)
+**2. 📄 [Kesque.com](https://github.com/clun/astra-sdk-java/wiki/Document-API)**
+2a. [Create an account] 
+2b. [Producer and consumer](https://github.com/clun/astra-sdk-java/wiki/Document-API#working-with-namespaces)
 
-**🛢️[Datastax Astra](https://github.com/clun/astra-sdk-java/wiki/Cql-Api-Drivers)**
-- [Create your instance](#)
-- [Create a keyspace](#)
-- [Create a table](#)
-- [Download the bundle](#)
+**3. 🛢️[Datastax Astra](https://github.com/clun/astra-sdk-java/wiki/Cql-Api-Drivers)**
+3a.[Create your instance](#)
+3b.[Create a keyspace](#)
+3c.[Create a table](#)
+3d.[Download the bundle](#)
 
-**🛠️ [Event Streaming](https://github.com/clun/astra-sdk-java/wiki/Devops-API)**
+**4. 🛠️ [Event Streaming](https://github.com/clun/astra-sdk-java/wiki/Devops-API)**
 - [Setup Pulsar Sink](#)
 - [Produce messages](#)
+- [Visualization](#)
 
 
 
