@@ -1,6 +1,12 @@
-**1. [🏠 Home](https://github.com/DataStax-Academy/workshop-pulsar/wiki)**
-a. [Housekeeping](https://github.com/clun/astra-sdk-java/wiki#introduction)
-b. [Intro to Pulsar](https://github.com/clun/astra-sdk-java/wiki#install-sdk)
+1. ** [🏠 Home](https://github.com/DataStax-Academy/workshop-pulsar/wiki)**
+    a. [Housekeeping](https://github.com/clun/astra-sdk-java/wiki#introduction)
+    b. [Intro to Pulsar](https://github.com/clun/astra-sdk-java/wiki#install-sdk)
+
+2. A numbered list
+    1. A nested numbered list
+    2. Which is numbered
+2. Which is numbered
+
 
 **2. 📄 [Kesque.com](https://github.com/clun/astra-sdk-java/wiki/Document-API)**
 2a. [Create an account] 
