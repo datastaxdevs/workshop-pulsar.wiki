@@ -7,6 +7,8 @@ During the workshop we will run different labs without needs for you to install 
 
 ## Introduction to Apache Pulsar
 
+![](https://pulsar.apache.org/img/pulsar.svg)
+
 As describe in the [website](https://pulsar.apache.org) **Apache Pulsar™** is a cloud-native, distributed messaging and streaming platform originally created at Yahoo! and now a top-level Apache Software Foundation project.
 
 During this first [lab] you will install the Apache Pulsar from the tarball, create some infrastructures components, then a topic to store messages, then you will read and write messages from it.
