@@ -1,5 +1,6 @@
-Welcome to the workshop-pulsar wiki!
+# Workshop Apache Cassandra™ and Pulsar
 
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/splash.png?raw=true)
 ## Prerequisites
 
 During the workshop we will run different labs without needs for you to install anything by using multiple free Software as a Service (Saas)  platforms. To use those platforms you need to signup with a **GITHUB Account.**
