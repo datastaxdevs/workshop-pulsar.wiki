@@ -1,27 +1,36 @@
-1. ** [🏠 Home](https://github.com/DataStax-Academy/workshop-pulsar/wiki)**
-    1. [Housekeeping](https://github.com/clun/astra-sdk-java/wiki#introduction)
-    2. [Intro to Pulsar](https://github.com/clun/astra-sdk-java/wiki#install-sdk)
+**[🏠 Home](https://github.com/DataStax-Academy/workshop-pulsar/wiki)**
+1. [Prerequisites](https://github.com/clun/astra-sdk-java/wiki#introduction)
+2. [Introduction to Pulsar](https://github.com/clun/astra-sdk-java/wiki#install-sdk)
 
-2. A numbered list
-    1. A nested numbered list
-    2. Which is numbered
-3. Which is numbered
+**📄 [Kesque.com](https://github.com/clun/astra-sdk-java/wiki/Document-API)**
+1. [Create your account](#sss) 
+2. [Create a cluster](#)
+3. [Create a topic](#)
+4. [Create a Producer](#)
+5. [Create a consumer](#)
+
+**🛢️[Datastax Astra](https://github.com/clun/astra-sdk-java/wiki/Cql-Api-Drivers)**
+1. [Create your instance](#)
+2. [Create a keyspace](#)
+3. [Create a table](#)
+4. [Download the bundle](#)
+
+**🛠️ [Event Streaming](https://github.com/clun/astra-sdk-java/wiki/Devops-API)**
+1. [Create a sink](#)
+2. [Check result in Astra](#)
+3. [Check result in Studio](#)
+4. [Run the stock demo](#)
+
+**🛠️ [Resource](https://github.com/clun/astra-sdk-java/wiki/Devops-API)**
+1. [Slides](#)
+2. [Datastax/dev](#)
+3. [DataStax Academy](#)
+4. [More Katacoda](#)
+5. [Stay connected](#)
 
 
-**2. 📄 [Kesque.com](https://github.com/clun/astra-sdk-java/wiki/Document-API)**
-2a. [Create an account] 
-2b. [Producer and consumer](https://github.com/clun/astra-sdk-java/wiki/Document-API#working-with-namespaces)
 
-**3. 🛢️[Datastax Astra](https://github.com/clun/astra-sdk-java/wiki/Cql-Api-Drivers)**
-3a.[Create your instance](#)
-3b.[Create a keyspace](#)
-3c.[Create a table](#)
-3d.[Download the bundle](#)
 
-**4. 🛠️ [Event Streaming](https://github.com/clun/astra-sdk-java/wiki/Devops-API)**
-- [Setup Pulsar Sink](#)
-- [Produce messages](#)
-- [Visualization](#)
 
 
 
