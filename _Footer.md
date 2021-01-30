@@ -1,1 +1,1 @@
- [Intro to Pulsar](#) | [Kesque](#) | [Astra](#) | [Streaming](#) | [Resources](#)
+ 🏠 [Intro to Pulsar](#) | 📨 [Kesque](#) ☁️ | ☁️ [Astra](#) | 💠[Streaming](#) | 🔥 [Resources](#)
