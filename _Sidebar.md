@@ -1,6 +1,6 @@
 **1. [🏠 Home](https://github.com/DataStax-Academy/workshop-pulsar/wiki)**
-- 1a. [Housekeeping](https://github.com/clun/astra-sdk-java/wiki#introduction)
-- 1b. [Intro to Pulsar](https://github.com/clun/astra-sdk-java/wiki#install-sdk)
+a. [Housekeeping](https://github.com/clun/astra-sdk-java/wiki#introduction)
+b. [Intro to Pulsar](https://github.com/clun/astra-sdk-java/wiki#install-sdk)
 
 **2. 📄 [Kesque.com](https://github.com/clun/astra-sdk-java/wiki/Document-API)**
 2a. [Create an account] 
