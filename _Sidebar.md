@@ -1,5 +1,5 @@
 **🏠 [I - Home](https://github.com/DataStax-Academy/workshop-pulsar/wiki)**
-1. [Prerequisites](https://github.com/clun/astra-sdk-java/wiki#introduction)
+1. [Prerequisites](https://github.com/DataStax-Academy/workshop-pulsar/wiki#prerequisites)
 2. [Introduction to Pulsar](https://github.com/clun/astra-sdk-java/wiki#install-sdk)
 
 **✉️ [II - Kesque.com](https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB2_Kesque)**
