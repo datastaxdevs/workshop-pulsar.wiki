@@ -49,11 +49,24 @@ Please give us a 👍 in the youtube chat when you are done.
 
 *Click commands on the left will copy them on the right. Screenshot above shows you step 1 over 8.*
 
-✅ **LAB1-ACTION4**: *(=katacoda step2)* 
+✅ **LAB1-ACTION4**: Follow instructions of Katacoda scenario step2
 
-✅ **LAB1-ACTION5**: *(=katacoda step3)* 
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-4.png?raw=true)
 
-✅ **LAB1-ACTION6**: *(=katacoda step4)* 
+*Click commands on the left will copy them on the right. Screenshot above shows you step 2 over 8.*
+
+✅ **LAB1-ACTION5**: Follow instructions of Katacoda scenario step3. Please wait for Pulsar to fully start before clicking continue. You are allowed to make fun on people that do not read instructions in the youtube chat.
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-5.png?raw=true)
+
+*Click commands on the left will copy them on the right. Screenshot above shows you step 3 over 8.*
+
+✅ **LAB1-ACTION6**: Follow instructions of Katacoda scenario step4. You will get some warning `Warning: Nashorn engine is planned to be removed from a future JDK release`, this is expected and not harmful. Narshorn is a javascript engine that have been introduced in JDK9 but it will be deprecated. We did some investigations and reason is it is too hard too maintain as the ECMA script evolves fast and the GraalVM'JS implementation is fast enough. [source](https://jaxenter.com/nashorn-javascript-engine-deprecated-145320.html)
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-6.png?raw=true)
+
+*Click commands on the left will copy them on the right. Screenshot above shows you step 4 over 8.*
+
 
 ✅ **LAB1-ACTION7**: *(=katacoda step5)* 
 
