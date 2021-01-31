@@ -2,7 +2,7 @@
 
 **🏁 [I - Getting Started](https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB1_GettingStarted)**
 
-**✉️ [II - Kesque.com](https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB2_Kesque)**
+**📩 [II - Kesque.com](https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB2_Kesque)**
 1. [Create your account](LAB2_Kesque#1-create-your-account) 
 2. [Create a Tenant](#)
 3. [Create a topic](#)
