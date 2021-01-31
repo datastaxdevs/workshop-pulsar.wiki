@@ -51,11 +51,11 @@ You can either use another browser like Chrome of Firefox or disable your ad-blo
 If you are doing the labs with us during the live stream please give us a THUMB UP in the youtube chat when you are done 👍.
 ```
 
-🚀🚀 Great ! This is it for this first lab and the use of Katacoda for today. You have seen multiple scenarios here if you have still time you can go on or come back later to experiment more patterns with Pulsar. In todays labs we will still use Pulsar but demonstrating other tools. 
+🚀🚀 **Great !** 🚀🚀 This is it for this first lab and the use of Katacoda for today. You have seen multiple scenarios here if you have still time you can go on or come back later to experiment more patterns with Pulsar. In todays labs we will still use Pulsar but demonstrating other tools. 
 
-Let's now move to the next lab.
+👉 Let's now move to the next lab 2️⃣
 
-[![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-4.png?raw=true)](#lab2)
+[![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-4.png?raw=true)](https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB2_Kesque)
 
 
 
