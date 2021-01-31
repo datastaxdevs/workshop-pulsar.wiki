@@ -10,9 +10,9 @@
 
 - Take a minute to look the menu here on the right, those are all the LABS and steps we will cover, use it to jump to the proper section or come back.
 
-.
+Ready?
 
-[![](https://dabuttonfactory.com/button.png?t=Start+!&f=Calibri-Bold&ts=20&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798)](#)
-
-
+<p align="center">
+ <img src="https://dabuttonfactory.com/button.png?t=Start+!&f=Calibri-Bold&ts=20&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+</p>
 
