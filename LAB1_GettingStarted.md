@@ -89,15 +89,19 @@ Here you will use the `pulsar-admin` tool. Note that You will get some warning `
 
 *Execute commands as shown above*
 
-#### ✅ STEP 10: Create a Producer
+#### ✅ STEP 10: Send and received more messages
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-10.png?raw=true)
 
-*Click commands on the left will copy them on the right. Screenshot above shows you step 8 over 8.*
+*Execute commands as shown above*
 
-#### ✅ STEP 11: Create a Producer
+#### ✅ STEP 11: End the Scenario
 
-#### ✅ STEP 12: Create a Producer
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-11.png?raw=true)
+
+*End scenario with `NEXT SCENARIO`*
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-12.png?raw=true)
 
 🚀🚀 **Great !** 🚀🚀 This is it for this first lab and the use of Katacoda for today. You have seen multiple scenarios here if you have still time you can go on or come back later to experiment more patterns with Pulsar. In todays labs we will still use Pulsar but demonstrating other tools. 
 
