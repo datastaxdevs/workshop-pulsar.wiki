@@ -2,15 +2,42 @@ Sofware as a service
 
 ## 1. Create your account
 
-![](kesque-00-web)
-## 2. Create a cluster
-## 3. Create a topic
-## 4. Create a Producer
-## 5. Create a consumer
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-00-web.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-01-login.png?raw=true)
 
+## 2. Create a Tenant
 
 kesque-astra-demo
 
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-02-createtenant1.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-03-createtenant2.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-04-createtenant3.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-05-createtenant4.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-06-createtenant5.png.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-07-dashboard.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-08-plan.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-09-cluster.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-10-namespace.png?raw=true)
+
+## 3. Create a topic
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-11-topic1.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-12-topic2.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-13-topic3.png?raw=true)
+
+## 4. Create a Producer
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-14-token.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-15-codesample.png?raw=true)
+
+GITPODS 
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-16-producer.png?raw=true)
+
+## 5. Create a consumer
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-17-consumer.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-18-both.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-19-subscription.png?raw=true)
 
 ```json
 {
@@ -37,3 +64,8 @@ kesque-astra-demo
 ]
 }
 ```
+
+## 6. Send messages from User interface
+
+
+Move to LAB3
