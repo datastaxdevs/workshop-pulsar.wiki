@@ -1,11 +1,22 @@
-Sofware as a service
+# 🎓 LAB2 - Apache Pulsar™ as a service with Kesaue.com
 
-## 1. Create your account
+<img src="https://static.kafkaesque.io/wp-content/uploads/2020/06/kesque_logo.svg" width="250" />
+
+---
+
+#### ✅ STEP 1: Sign up to Kesque.com
+
+[https://kesque.com](https://kesque.com/) is a Cloud Messaging service, fully managed and Powered by Apache Pulsar®. It provides a free tier that you can without any credit card.
+
+Open [https://kesque.com](https://kesque.com/) and locate the `TRY FOR FREE` button on the top right hand corner.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-00-web.png?raw=true)
+
+Register using existing account such as LinkedIn, Github, Twitter or create a new account with you address mail. As you have no tenant yet you will be redirected to the tenant creation page.
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-01-login.png?raw=true)
 
-## 2. Create a Tenant
+#### ✅ STEP 2: Create a Tenant
 
 kesque-astra-demo
 
