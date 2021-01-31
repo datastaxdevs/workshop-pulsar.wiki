@@ -1,4 +1,4 @@
-🏠 [Prerequisites](https://github.com/DataStax-Academy/workshop-pulsar/wiki)
+**🏠 [Home](https://github.com/DataStax-Academy/workshop-pulsar/wiki)**
 
 **🏁 [I - Getting Started](https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB1_GettingStarted)**
 
