@@ -70,11 +70,31 @@ Please give us a 👍 in the youtube chat when you are done.
 
 ✅ **LAB1-ACTION7**: *(=katacoda step5)* 
 
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-7.png?raw=true)
+
+*Click commands on the left will copy them on the right. Screenshot above shows you step 5 over 8.*
+
+
 ✅ **LAB1-ACTION8**: *(=katacoda step6)* 
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-8.png?raw=true)
+
+*Click commands on the left will copy them on the right. Screenshot above shows you step 6 over 8.*
+
 
 ✅ **LAB1-ACTION9**: *(=katacoda step7)* 
 
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-9.png?raw=true)
+
+*Click commands on the left will copy them on the right. Screenshot above shows you step 7 over 8.*
+
+
 ✅ **LAB1-ACTION10**: *(=katacoda step8)* 
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-10.png?raw=true)
+
+*Click commands on the left will copy them on the right. Screenshot above shows you step 8 over 8.*
+
 
 
 🚀🚀 **Great !** 🚀🚀 This is it for this first lab and the use of Katacoda for today. You have seen multiple scenarios here if you have still time you can go on or come back later to experiment more patterns with Pulsar. In todays labs we will still use Pulsar but demonstrating other tools. 
