@@ -27,13 +27,21 @@ Katacoda may not work on Brave browsers due to cookies being blocked.
 You can either use another browser like Chrome of Firefox or disable your ad-blockers.
 ```
 
-✅ **LAB1-STEP1**: Open [pulsar scenarios page](https://www.katacoda.com/datastax/courses/pulsar) created by Datastax teams and select the first scenario. *Getting Started with Apache Pulsar™*
-
+✅ **LAB1-STEP1**: Open [pulsar scenarios page](https://www.katacoda.com/datastax/courses/pulsar) created by Datastax teams and select the first scenario. *Getting Started with Apache Pulsar™* by clicking the `Start Scenario` button
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-1.png?raw=true)
+
+✅ **LAB1-STEP2**: Once the scenario page opened you can start the steps by click again to the orange `Start Scenario` button on the left.
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-2.png?raw=true)
+
+✅ **LAB1-STEP3**: Follow the steps from 1 to 8. You don't need to copy pat commands. Clicking a command on the left panel will paste it on the right terminal (Magic !)
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-3.png?raw=true)
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-4.png?raw=true)
+
+🚀🚀 Great ! This is it for this first lab and the use of Katacoda for today. You have seen multiple scenarios here so you can come back later to experiment more patterns with Pulsar. In next labs we will still use Pulsar but demonstrating other tools. Let's move to the next lab.
+
+[![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-4.png?raw=true)](#)
 
 
 
