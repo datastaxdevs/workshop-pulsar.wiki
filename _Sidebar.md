@@ -1,6 +1,6 @@
-**🏠 [I - Home](https://github.com/DataStax-Academy/workshop-pulsar/wiki)**
-1. [Prerequisites](https://github.com/DataStax-Academy/workshop-pulsar/wiki#-prerequisites)
-2. [**LAB:** Getting started with Pulsar](https://github.com/DataStax-Academy/workshop-pulsar/wiki#-lab1---getting-started-with-apache-pulsar)
+🏠 [Prerequisites](https://github.com/DataStax-Academy/workshop-pulsar/wiki)
+
+**🏁 [I - Getting Started](https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB1_GettingStarted)**
 
 **✉️ [II - Kesque.com](https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB2_Kesque)**
 1. [Create your account](LAB2_Kesque#1-create-your-account) 
