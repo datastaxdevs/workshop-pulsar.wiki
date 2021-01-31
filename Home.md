@@ -13,6 +13,8 @@
 Ready?
 
 <p align="center">
+<a href=https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB1_GettingStarted">
  <img src="https://dabuttonfactory.com/button.png?t=Start+!&f=Calibri-Bold&ts=20&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+</a>
 </p>
 
