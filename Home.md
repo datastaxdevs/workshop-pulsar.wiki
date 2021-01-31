@@ -1,4 +1,4 @@
-# Workshop Apache Cassandra™ and Pulsar
+# Workshop Apache Cassandra™ and Apache Pulsar™
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/splash.png?raw=true)
 ## Prerequisites
@@ -15,13 +15,16 @@ As describe in the [website](https://pulsar.apache.org) **Apache Pulsar™** is 
 
 During this first **lab** you will install the Apache Pulsar from the tarball, create some infrastructures components, then a topic to store messages, then you will read and write messages from it.
 
-<img src="https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-home.png?raw=true" width="300"/>
+<img src="https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-1.png?raw=true" width="300"/>
+
+<img src="https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-2.png?raw=true" width="300"/>
+
+<img src="https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/logo-katacoda.png?raw=true" width="300"/>
+<img src="https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/logo-katacoda-1.png?raw=true" width="300"/>
 
 [Katacoda](https://www.katacoda.com/) is a platform providing interactive Learning and training for Software Engineers. 
 
 ✅ **STEP 1**: Open [pulsar scenarios page](https://www.katacoda.com/datastax/courses/pulsar) created by Datastax teams and select the first scenario. *[Getting Started with Apache Pulsar™]()*
-
-
 
 [Documentation](https://pulsar.apache.org/docs/en/standalone)
 
