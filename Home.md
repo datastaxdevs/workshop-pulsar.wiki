@@ -35,13 +35,19 @@ You can either use another browser like Chrome of Firefox or disable your ad-blo
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-2.png?raw=true)
 
-✅ **LAB1-STEP3**: Follow the steps from 1 to 8. You don't need to copy pat commands. Clicking a command on the left panel will paste it on the right terminal (Magic !)
-
+✅ **LAB1-STEP3**: You don't need to copy paste commands. Click a command area on the left panel and it will be pasted it in the terminal on the right panel (Magic !). After executing each commands and **read instructions** you can navigate to the next steps with `CONTNUE`. Proceed with the steps from 1 to 8. 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-3.png?raw=true)
 
-🚀🚀 Great ! This is it for this first lab and the use of Katacoda for today. You have seen multiple scenarios here so you can come back later to experiment more patterns with Pulsar. In next labs we will still use Pulsar but demonstrating other tools. Let's move to the next lab.
+```
+ℹ️ Let us know your are done :
+If you are doing the labs with us during the live stream please give us a THUMB UP in the youtube chat when you are done 👍.
+```
 
-[![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-4.png?raw=true)](#)
+🚀🚀 Great ! This is it for this first lab and the use of Katacoda for today. You have seen multiple scenarios here if you have still time you can go on or come back later to experiment more patterns with Pulsar. In todays labs we will still use Pulsar but demonstrating other tools. 
+
+Let's now move to the next lab.
+
+[![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-4.png?raw=true)](#lab2)
 
 
 
