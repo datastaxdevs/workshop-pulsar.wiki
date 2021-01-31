@@ -1,32 +1,39 @@
 # Workshop Apache Cassandra™ and Apache Pulsar™
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/splash.png?raw=true)
+
 ## Prerequisites
 
-- During the workshop we will run different labs **without need for you to install anything** by using multiple free Software as a Service (Saas) platforms. 
+- During this session we will run different labs **without need for you to install anything** by using multiple free Software as a Service (Saas) cloud platforms.
 
-- To use those platforms you need to signup with a **GITHUB Account.**
+- To use those solutions you will need to signup with a **GITHUB Account.**
 
 ## Introduction to Apache Pulsar
 
 <img src="https://pulsar.apache.org/img/pulsar.svg" width="300" />
 
-As describe in the [website](https://pulsar.apache.org) **Apache Pulsar™** is a cloud-native, distributed messaging and streaming platform originally created at Yahoo! and now a top-level Apache Software Foundation project.
+As described in the [official website](https://pulsar.apache.org), **Apache Pulsar™** is a cloud-native, distributed messaging and streaming platform originally created at Yahoo! and now a top-level Apache Software Foundation project. To know more you can browse the [reference documentation](https://pulsar.apache.org/docs/en/standalone).
 
-During this first **lab** you will install the Apache Pulsar from the tarball, create some infrastructures components, then a topic to store messages, then you will read and write messages from it.
+### 🎓 LAB1 - Getting started with Apache Pulsar™
 
-<img src="https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-1.png?raw=true" width="300"/>
+During this first **lab** you will install the Apache Pulsar from the tarball, create some infrastructures components, then a topic to store messages, then you will read and write messages from it. You don't have to install anything because we leverage on [**Katacoda**](https://www.katacoda.com/) is a platform providing interactive Learning and training for Software Engineers. 
 
-<img src="https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-2.png?raw=true" width="300"/>
+<img src="https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/logo-katacoda-2.png?raw=true" width="300"/>
 
-<img src="https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/logo-katacoda.png?raw=true" width="300"/>
-<img src="https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/logo-katacoda-1.png?raw=true" width="300"/>
+```
+ℹ️ Information:
+------------------
+Katacoda may not work on Brave browsers due to cookies being blocked. 
+You can either use another browser like Chrome of Firefox or disable your ad-blockers.
+```
 
-[Katacoda](https://www.katacoda.com/) is a platform providing interactive Learning and training for Software Engineers. 
+✅ **LAB1-STEP1**: Open [pulsar scenarios page](https://www.katacoda.com/datastax/courses/pulsar) created by Datastax teams and select the first scenario. *Getting Started with Apache Pulsar™*
 
-✅ **STEP 1**: Open [pulsar scenarios page](https://www.katacoda.com/datastax/courses/pulsar) created by Datastax teams and select the first scenario. *[Getting Started with Apache Pulsar™]()*
 
-[Documentation](https://pulsar.apache.org/docs/en/standalone)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-1.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-2.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-3.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-4.png?raw=true)
 
 
 
