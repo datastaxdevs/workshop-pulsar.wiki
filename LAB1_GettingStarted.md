@@ -1,6 +1,8 @@
-## 🎓 LAB1 - Getting started with Apache Pulsar™
+# 🎓 LAB1 - Getting started with Apache Pulsar™
 
 <img src="https://pulsar.apache.org/img/pulsar.svg" width="250" />
+
+---
 
 As described in the [official website](https://pulsar.apache.org), **Apache Pulsar™** is a cloud-native, distributed messaging and streaming platform originally created at Yahoo! and now a top-level Apache Software Foundation project. To know more you can browse the [reference documentation](https://pulsar.apache.org/docs/en/standalone).
 
