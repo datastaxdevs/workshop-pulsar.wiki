@@ -62,19 +62,35 @@ Let's open the different items in menu on the left to list which objects have be
 
 #### ✅ STEP 4: Create a topic
 
--  Click the item `Topics` in the left menu. Then create a topic name **`astra`**, it will be easier for the mapping.
+- Click the item `Topics` in the left menu. Click the `+ Topic` button to open the creation popup.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-11-topic1.png?raw=true)
 
+- Provide the topic name. We recommend to use **`astra`**, it will be easier for mapping definition later. Then **Click OK**. There is no need here to check the *Partitioned* checkbox as in the free tier we are working on a single datacenter/namespace.
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-12-topic2.png?raw=true)
+
+- The topic is now created and you can see that it has no producer, nor consumer. Let's change that.
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-13-topic3.png?raw=true)
 
 #### ✅ STEP 5: Create a Producer
 
+To connect to Kesque service you need 3 things:
+
+- A **Service URL** based on the datacenter name `pulsar+ssl://uswest2.aws.kafkaesque.io:6651`. Note that we are using the pulsar binary protocol but HTTP *(https://uswest2.aws.kafkaesque.io:8085)* and websockets *(wss://uswest2.aws.kafkaesque.io:8001)* are also available (cf dashboard screen).
+
+- The **topic URL** that will will build with the following pattern `persistent://<tenant_name>/<datacenter_name>/<topic_name>` 
+
+- An **Authentication token**. To retrieve this one click the item `Credentials` in the left menu. Then click the banner `Click to show connect token`. You can copy the value of the token in your clipboard or in a file somewhere on your machine.
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-14-token.png?raw=true)
+
+- Click the item `Codes Samples` in the left menu. There you find instructions to create producer and consumer in multiple languages. I pick JAVA because this is where I am the more at ease but you can try with another language (we won't provide code for those)
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-15-codesample.png?raw=true)
 
-GITPODS 
+ 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-16-producer.png?raw=true)
 
 #### ✅ STEP 6: Create a consumer
