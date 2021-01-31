@@ -44,21 +44,32 @@ As you have no tenant yet you will be redirected to the tenant creation page.
 
 Let's open the different items in menu on the left to list which objects have been created for us. (*SPOILER ALERT:it might be the same as we use for the **LAB1**)*
 
-- The dashboard reminds you that we pick the datacenter `` and the name of your tenant (for me `kesque-astra-demo`)
+- Click the item `Dashboard` in the left menu. The dashboard shows you that we picked the datacenter `uswest2-AWS` and reminds the name of your tenant (for me `kesque-astra-demo`)
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-07-dashboard.png?raw=true)
 
+-  Click the item `Plans` in the left menu. It shows that we are using the free tier
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-08-plan.png?raw=true)
+
+-  Click the item `Clusters` in the left menu. It shows that the only object in the cluster as of now is a namespace
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-09-cluster.png?raw=true)
+
+-  Click the item `Namespaces` in the left menu. It shows the empty namespace `local-uswest2-aws` which is the concatenation of `local` and the name of your datacenter. `uswest2-aws`
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-10-namespace.png?raw=true)
 
-## 3. Create a topic
+#### ✅ STEP 4: Create a topic
+
+-  Click the item `Topics` in the left menu. Then create a topic name **`astra`**, it will be easier for the mapping.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-11-topic1.png?raw=true)
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-12-topic2.png?raw=true)
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-13-topic3.png?raw=true)
 
-## 4. Create a Producer
+#### ✅ STEP 5: Create a Producer
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-14-token.png?raw=true)
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-15-codesample.png?raw=true)
@@ -66,7 +77,7 @@ Let's open the different items in menu on the left to list which objects have be
 GITPODS 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-16-producer.png?raw=true)
 
-## 5. Create a consumer
+#### ✅ STEP 6: Create a consumer
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-17-consumer.png?raw=true)
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-18-both.png?raw=true)
