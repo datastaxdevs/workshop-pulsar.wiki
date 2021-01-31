@@ -1,4 +1,4 @@
-# 🎓 LAB2 - Apache Pulsar™ as a service with Kesaue.com
+# 🎓 LAB2 - Apache Pulsar™ as a service with Kesque.com
 
 <img src="https://static.kafkaesque.io/wp-content/uploads/2020/06/kesque_logo.svg" width="250" />
 
@@ -6,26 +6,48 @@
 
 #### ✅ STEP 1: Sign up to Kesque.com
 
-[https://kesque.com](https://kesque.com/) is a Cloud Messaging service, fully managed and Powered by Apache Pulsar®. It provides a free tier that you can without any credit card.
+[https://kesque.com](https://kesque.com/) is a Cloud Messaging service, fully managed and Powered by Apache Pulsar®. It provides a free tier that you can use without providing any credit card.
 
 Open [https://kesque.com](https://kesque.com/) and locate the `TRY FOR FREE` button on the top right hand corner.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-00-web.png?raw=true)
 
-Register using existing account such as LinkedIn, Github, Twitter or create a new account with you address mail. As you have no tenant yet you will be redirected to the tenant creation page.
+Register using existing account such as LinkedIn, Github, Twitter or create a new account with you address mail.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-01-login.png?raw=true)
 
 #### ✅ STEP 2: Create a Tenant
 
-kesque-astra-demo
+As you have no tenant yet you will be redirected to the tenant creation page. 
+
+- For the tenant name you can pick what you like, i chose `kesque-astra-demo`, then **click `NEXT`**
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-02-createtenant1.png?raw=true)
+
+- For the datacenter name **YOU MUST PICK `uswest2.aws`**, **click `NEXT`**
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-03-createtenant2.png?raw=true)
+
+- Next screen will ask you to accept the general conditions by `checking the checkbox`. **click `NEXT`**
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-04-createtenant3.png?raw=true)
+
+- You got a summary screen, if you are ok with the values **click `Confirm`**
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-05-createtenant4.png?raw=true)
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-06-createtenant5.png.png?raw=true)
+
+- Once ready. your get the following page, **click `Let's GO`**
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-06-createtenant5.png?raw=true)
+
+#### ✅ STEP 3: Discover your cluster
+
+Let's open the different items in menu on the left to list which objects have been created for us. (*SPOILER ALERT:it might be the same as we use for the **LAB1**)*
+
+- The dashboard reminds you that we pick the datacenter `` and the name of your tenant (for me `kesque-astra-demo`)
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-07-dashboard.png?raw=true)
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-08-plan.png?raw=true)
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-09-cluster.png?raw=true)
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-10-namespace.png?raw=true)
