@@ -1,13 +1,13 @@
 **🏠 [I - Home](https://github.com/DataStax-Academy/workshop-pulsar/wiki)**
 1. [Prerequisites](https://github.com/DataStax-Academy/workshop-pulsar/wiki#prerequisites)
-2. [Introduction to Pulsar](https://github.com/clun/astra-sdk-java/wiki#install-sdk)
+2. [Introduction to Pulsar](https://github.com/DataStax-Academy/workshop-pulsar/wiki#introduction-to-apache-pulsar)
 
 **✉️ [II - Kesque.com](https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB2_Kesque)**
 1. [Create your account](LAB2_Kesque#1-create-your-account) 
-2. [Create a cluster](#)
+2. [Create a Tenant](#)
 3. [Create a topic](#)
 4. [Create a Producer](#)
-5. [Create a consumer](#)
+5. [Create a Consumer](#)
 
 **🛢️ [III - Datastax Astra](https://github.com/clun/astra-sdk-java/wiki/Cql-Api-Drivers)**
 1. [Create your instance](#)
