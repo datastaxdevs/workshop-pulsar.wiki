@@ -1,4 +1,4 @@
-# Workshop Apache Cassandra™ and Apache Pulsar™
+# LABS - Apache Cassandra™ and Apache Pulsar™
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/splash.png?raw=true)
 
