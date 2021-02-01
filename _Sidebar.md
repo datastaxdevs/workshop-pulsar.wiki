@@ -4,12 +4,13 @@
 
 **📩 [II - Kesque.com](https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB2_Kesque)**
 1. [Create your account](LAB2_Kesque#-step-1-sign-up-to-kesquecom) 
-2. [Create a Tenant](#)
-3. [Create a topic](#)
-4. [Create a Producer](#)
-5. [Create a Consumer](#)
+2. [Create a Tenant](LAB2_Kesque#-step-2-create-a-tenant)
+3. [Discover your cluster](LAB2_Kesque#-step-3-discover-your-cluster)
+4. [Create a topic](LAB2_Kesque#-step-4-create-a-topic)
+5. [Create a Producer](LAB2_Kesque#-step-5-create-a-producer)
+6. [Create a Consumer](LAB2_Kesque#-step-6-create-a-consumer)
 
-**🛢️ [III - Datastax Astra](https://github.com/clun/astra-sdk-java/wiki/Cql-Api-Drivers)**
+**🛢️ [III - Datastax Astra](https://github.com/clun/astra-sdk-java/wiki/LAB3_Astra)**
 1. [Create your instance](#)
 2. [Create a keyspace](#)
 3. [Create a table](#)
