@@ -143,7 +143,7 @@ Open the class `com.datastax.pulsar.SimplePulsarProducer` and check that the cod
 - Execute the following class to run the producer:
 
 ```bash
-mvn exec:java -DmainClass=com.datastax.pulsar.SimplePulsarProducer
+mvn exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarProducer 
 ```
 
 Expected output in the console
@@ -154,6 +154,10 @@ Expected output in the user interface
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-16-producer.png?raw=true)
 
 #### ✅ STEP 6: Create a consumer
+
+```bash
+mvn exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarConsumer
+```
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-17-consumer.png?raw=true)
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-18-both.png?raw=true)
