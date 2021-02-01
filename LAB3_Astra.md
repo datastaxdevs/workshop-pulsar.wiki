@@ -40,17 +40,42 @@ Make sure to chose a password with minimum 8 characters, containing upper and lo
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-04-createdb3.png?raw=true)
 
-- You know the Db is ready when the dot is green and the status move to `Active`
+- You know the Db is ready when the dot is green and the status move to `Active` you can then click `CONNECT`.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-05-createdb4.png?raw=true)
 
-- You can now click `CONNECT` 
+- Select `SUMMARY` tab to visualise all metadata of your Astra, Cassandra, instance.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-06-summary.png?raw=true)
 
 #### ✅ STEP 3: Create a table
 
+- Select tab `CQLConsole` to see the `cqlsh` command line interface (cli). You might notice that there is no need to provide credentials, it is handled automatically for use and this is it the reason why the user name is `token`
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-07-cqlconsole1.png?raw=true)
+
+- Enter the command `describe keyspaces` to see a list of available keyspaces. You find the one we created `pulsar` and system ones.
+
+```sql
+describe keyspaces
+```
+
+- Select the `pulsar` keyspace with the Cassandra Query Language (CQL) `USE` instruction. It will useful to avoid us always providing the keyspace name as a prefix in our commands.
+
+```sql
+use pulsar
+```
+
+- We are now ready to create a table that matches the fields of our JSON. We will call this table `products`
+
+```sql
+CREATE TABLE pulsar.products (
+    id text PRIMARY KEY,
+    description text
+) 
+```
+
+- This is what your console should look like
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-08-cqlconsole2.png?raw=true)
 
@@ -59,20 +84,11 @@ Make sure to chose a password with minimum 8 characters, containing upper and lo
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-10-securebundle.png?raw=true)
 
 
-```sql
-describe keyspaces
-```
 
-```sql
-use pulsar
-```
 
-```sql
-CREATE TABLE pulsar.products (
-    id text PRIMARY KEY,
-    description text
-) 
-```
+
+
+
 
 ```sql
 SELECT id,value FROM pulsar.products;
