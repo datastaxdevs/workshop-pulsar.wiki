@@ -2,7 +2,7 @@
 
 **🏁 [I - Getting Started](https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB1_GettingStarted)**
 
-**📩 [II - Kesque.com](https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB2_Kesque)**
+**📩 [II - Kesque.com](LAB2_Kesque)**
 1. [Create your account](LAB2_Kesque#-step-1-sign-up-to-kesquecom) 
 2. [Create a Tenant](LAB2_Kesque#-step-2-create-a-tenant)
 3. [Discover your cluster](LAB2_Kesque#-step-3-discover-your-cluster)
@@ -12,19 +12,19 @@
 7. [Show messages in the UI](LAB2_Kesque#-step-7-messages-in-the-user-interface)
 8. [Create a consumer](LAB2_Kesque#-step-8-create-a-consumer-in-java)
 
-**🛢️ [III - Datastax Astra](https://github.com/clun/astra-sdk-java/wiki/LAB3_Astra)**
+**🛢️ [III - Datastax Astra](LAB3_Astra)**
 1. [Create your instance](#)
 2. [Create a keyspace](#)
 3. [Create a table](#)
 4. [Download the bundle](#)
 
-**📊 [IV - Event Streaming](https://github.com/clun/astra-sdk-java/wiki/Devops-API)**
+**📊 [IV - Event Streaming](LAB4_Streaming)**
 1. [Create a sink](#)
 2. [Check result in Astra](#)
 3. [Check result in Studio](#)
 4. [Run the stock demo](#)
 
-**🛠️ [V - Resources](https://github.com/clun/astra-sdk-java/wiki/Devops-API)**
+**🛠️ [V - Resources](LAB5_Resources)**
 1. [Slides](#)
 2. [Datastax/dev](#)
 3. [DataStax Academy](#)
