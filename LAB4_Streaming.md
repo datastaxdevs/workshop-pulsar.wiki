@@ -1,8 +1,8 @@
 #### ✅ STEP 1: Create a sink
 
+#### ✅ STEP 2: Validate data is in the DB
 
-#### ✅ STEP 2: Validate data is there in the DB
-
+#### ✅ STEP 3: Check Datastax Studio
 
 👏👏 Bravo ! 👏👏 This is it for `lab4. 
 
