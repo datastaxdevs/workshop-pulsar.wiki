@@ -120,7 +120,7 @@ We need you to execute a bit of Java, you need an IDE. We will use [Gitpod](http
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-1-home.png?raw=true)
 
-- In the left panel (EXPLORER) locate the file `application.properties` in folder `src/main/resources`. Open the file and replace the authentication token with the one you have in your clipboard (CTRL+V).
+- In the left panel (EXPLORER) locate the file `application.properties` in folder `src/main/resources`. Open the file and replace the authentication token with the one you have in your clipboard (CTRL+V). **NOTE: If you used a different tenant name from the one provided in the example _"kesque-astra-demo"_ ensure you update the `kesque.tenant_name` property to reflect the name you chose otherwise the run application step will fail.**
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-2-conf.png?raw=true)
 
