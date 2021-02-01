@@ -1,4 +1,4 @@
-# 🎓 LAB2 - Apache Pulsar™ as a service with Kesque.com
+# 🎓 LAB2 - Saas Apache Pulsar™ with Kesque.com
 
 <img src="https://static.kafkaesque.io/wp-content/uploads/2020/06/kesque_logo.svg" width="250" />
 
@@ -215,15 +215,16 @@ Now let's go back to `JAVA`. Good news everything is wire for you.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-4-newterminal.png?raw=true)
 
+- The new terminal open aside the existing one....
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-5-newterminal.png?raw=true)
 
-- Make sure your are in proper folder
-
-``
+- Make sure your are in expected directory by executing the following command
+```
 cd /workspace/workshop-pulsar/pulsar-demo
 ```
 
-- Run the consumer. You should now have both Producer and Consumer in the same windows.
+- Run the consumer with the maven command below. You should now have both Producer and Consumer running in different terminals but visible in the same gitpod user interface AWESOME 😎
 
 ```bash
 mvn exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarConsumer
