@@ -22,9 +22,9 @@
 4. [Download the bundle](LAB3_Astra#-step-4-download-the-cloud-secure-bundle)
 
 **📊 [IV - Event Streaming](LAB4_Streaming)**
-1. [Create a sink](#)
-2. [Check result in Astra](#)
-3. [Check result in Studio](#)
+1. [Create a sink](LAB4_Streaming#-step-1-create-a-sink)
+2. [Check result in Astra](LAB4_Streaming#-step-2-validate-data-is-in-the-db)
+3. [Check result in Studio](LAB4_Streaming#-step-3-check-datastax-studio)
 
 **🛠️ [V - Resources](LAB5_Resources)**
 1. [Slides](#)
