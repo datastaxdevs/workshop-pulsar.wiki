@@ -79,25 +79,36 @@ CREATE TABLE pulsar.products (
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-08-cqlconsole2.png?raw=true)
 
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-09-cqlconsole3.png?raw=true)
-
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-10-securebundle.png?raw=true)
-
-
-
-
-
-
-
+- To list values in the table we will use the following CQL Statement
 
 ```sql
 SELECT id,value FROM pulsar.products;
 ```
 
+- This is what your console should look like
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-09-cqlconsole3.png?raw=true)
+
 #### ✅ STEP 4: Download the cloud secure bundle
 
+Alright, your database is set and ready to receive messages from Pulsar, yet but we need to download credentials locally to do so.
 
-👏👏 Bravo ! 👏👏 This is it for `lab3`. You have a database and a table ready to receive messages.
+To connect to ASTRA DB there are multiple ways: Drivers, Rest API, Document API, GraphQl QPI, Dataloader, Spark Connector...etc. The Pulsar component leverages on the Cassandra Java Drivers (pulsar is written in JAVA) and as such we need the secure bundle.
+
+- Select the `Connect` TAB, then pick the JAVA language and finally download the ZIP.  
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-10-securebundle.png?raw=true)
+
+At this point we can see some parallel concepts in Cassandra and Pulsar.
+
+| Cassandra Concept  | Pulsar Concept|
+|---|---|
+| **Database Name** | Tenant name |
+| **Keyspace Name** | Namespace name|
+| **Table name** | Topic name |
+| **SecureBundle** | Authentication token |
+
+🍬 🍬  Sweet ! 🍭🍭 This is it for `lab3`. You have a database and a table ready to receive messages. It is now time to connect those 2 bad boys.
 
 <p align="center">
 <a href="https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB4_Streaming">
