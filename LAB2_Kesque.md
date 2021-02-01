@@ -209,17 +209,17 @@ We know messages are coming, it is now time to show them. To do so we will use..
 
 #### ✅ STEP 8: Create a consumer in JAVA
 
-Now let's go back to `JAVA`. Good news everything is wire for you.
+Now let's go back to `JAVA`. Good news everything is wired for you.
 
 - In **GITPOD** Open a new terminal in gitpod by locating the `Split Terminal` on the top left hand corner or the existing terminal
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-4-newterminal.png?raw=true)
 
-- The new terminal open aside the existing one....
+- The new terminal opens beside the existing one....
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-5-newterminal.png?raw=true)
 
-- Make sure your are in expected directory by executing the following command
+- Make sure your are in the expected directory by executing the following command
 ```
 cd /workspace/workshop-pulsar/pulsar-demo
 ```
@@ -236,7 +236,7 @@ mvn exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarConsumer
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-23-topic.png?raw=true)
 
-- In the astra topic view click **`DETAILS`**. Then looks for tabs `Consumers` and `Subscriptions` it should look like for the consumer:
+- In the astra topic view click **`DETAILS`**. Then look for tabs `Consumers` and `Subscriptions` it should look like this for the consumer:
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-24-consumer.png?raw=true)
 
