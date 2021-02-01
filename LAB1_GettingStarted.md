@@ -8,7 +8,7 @@ As described in the [official website](https://pulsar.apache.org), **Apache Puls
 
 <img src="https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/logo-katacoda-2.png?raw=true" width="300"/>
 
-During this first **lab** you will install the Apache Pulsar from the tarball, create some infrastructures components, then a topic to store messages, then you will read and write messages from it. You don't have to install anything because we leverage on [**Katacoda**](https://www.katacoda.com/) is a platform providing interactive Learning and training for Software Engineers. 
+During this first **lab** you will install Apache Pulsar from the tarball, create some infrastructure components, then a topic to store messages, then you will read and write messages from it. You don't have to install anything because we leverage [**Katacoda**](https://www.katacoda.com/), a platform providing interactive learning and training for Software Engineers. 
 
 ```
 ℹ️ Before Starting
@@ -41,7 +41,7 @@ The scenario starts with a short overview and an estimate of the time needed her
 
 Welcome to the first step of the Katacoda scenario **Install Pulsar**. You don't need to copy the commands. Click a command area on the left panel and it will be pasted in the terminal on the right panel (Magic !). 
 
-After executing each command and **read related instructions** you can navigate to the phase by clicking `CONTINUE`.
+After executing each command and **read related instructions** you can navigate to the next phase by clicking `CONTINUE`.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-3.png?raw=true)
 
@@ -57,7 +57,7 @@ This screen will help you **Configure Pulsar** to fit the limitations of the Kat
 
 #### ✅ STEP 5: Run Pulsar
 
-In this **Run Pulsar** screen it is now time to start Pulsar. Please wait for Pulsar to fully start before clicking continue. You are allowed to make fun on people that do not read instructions in the you tube chat 🤭
+In this **Run Pulsar** screen it is now time to start Pulsar. Please wait for Pulsar to fully start before clicking continue. You are allowed to make fun of people that do not read instructions in the youtube chat 🤭
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-5.png?raw=true)
 
