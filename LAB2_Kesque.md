@@ -147,7 +147,13 @@ pulsarProducer = pulsarClient
   .create();
 ```
 
-- Execute the following command to run the producer. `SimplePulsarProducer` will send a random message per second until it is stopped with `(CTL+C)`
+- Make sure your are in the expected directory by executing the following command in the terminal
+
+```
+cd /workspace/workshop-pulsar/pulsar-demo
+```
+
+- Then execute the following command to run the producer. `SimplePulsarProducer` will send a random message per second until it is stopped with `(CTL+C)`
 
 ```bash
 mvn compile exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarProducer 
