@@ -20,6 +20,11 @@ This is what it looks like on the user interface:
 
 8. Click on the banner `click for extra settings` and create some keys
 
+| Key  | Value
+|---|---|
+| topic.astra.pulsar.products.mapping | id=value.id,description=value.value |
+| ignoreErrors | ALL |
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-03-addsink3.png?raw=true)
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-04-addsink4.png?raw=true)
