@@ -164,48 +164,73 @@ mvn compile exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarProducer
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-3-logproducer.png?raw=true)
 
-- In the Kesque user interface you can open the `Topics` details and see the producer is now there and size of the topic is on the rise.
+- In the `Kesque` user interface you can open the `Topics` details and see the producer is now there and size of the topic is on the rise. Then click **`details`** to see more
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-16-producer1.png?raw=true)
 
-- Click `details` to see more
+- You can notice here more information is displayed like schema informations or gauges. Then click **`Producers`** to list producers 
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-17-producer2.png?raw=true)
 
-- Click `Producers` to list producers and see our little job. 
+- This is our little job running. Then click **`Schemas`** to list schemas.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-18-producer3.png?raw=true)
 
-- Click `Schema`. Very cool message schema has been created with our first messages. The validation is not enabled but it will be helpful when it comes to map this messages into the database.
+- Very cool ! Message schema has been created with our first messages. The validation is not enabled but it will be helpful when it comes to map this messages into the database.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-19-producer4.png?raw=true)
 
 #### ✅ STEP 7: Messages in the User Interface
 
-we know messages are coming it is now time to read them.
+We know messages are coming, it is now time to show them. To do so we will use... `consumer`. Before jumping into the Consumer java code let's try the user interface and see what we can do here.
 
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-webclient-1.png?raw=true)
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-webclient-2.png?raw=true)
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-webclient-3.png?raw=true)
+- In the menu on the left pick `Test Clients` and setup the existing client to connect to our topic `astra` you need to edit the following properties.
 
-```json
-{
-  "type": "record",
-  "name": "MyBean",
-  "namespace": "com.datastax.pulsar.pulsar_demo.MyProducer",
-  "fields": [
-    { "name": "id", "type": ["null","string"],"default": null},
-    { "name": "value", "type": ["null", "string"], "default": null}
-  ]
-}
-```
+| Property  | Value
+|---|---|
+| **PRODUCER TOPIC** | `astra` |
+| **NAMESPACE** | `local-uswest2-aws` |
+| **SUBSCRIPTION NAME** | `client-ui` |
+| **TOPIC TYPE** | `persistent` |
+| **CONSUMER TOPIC** | `astra` |
+| **SUBSCRIPTION TYPE** | `shared` |
+| **KEY** | *let it blank* |
 
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-20-webclient-1.png?raw=true)
+
+- You can now click on `Connect` to see message coming:
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-21-webclient-2.png?raw=true)
+
+- You can copy paste one of the message in the area `YOUR MESSAGE` and click `SEND` the message will appear both as produced and consumed with different colors.
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-22-webclient-3.png?raw=true)
+
+- (OPTIONAL) You can go back to the topic details page ask detailed in `STEP6`  and list consumers and subscriptions
 
 #### ✅ STEP 8: Create a consumer in JAVA
+
+Now let's go back to `JAVA`. Good news everything is wire for you.
+
+- In **GITPOD** Open a new terminal in gitpod by locating the `Split Terminal` on the top left hand corner or the existing terminal
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-4-newterminal.png?raw=true)
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-5-newterminal.png?raw=true)
+
+- Make sure your are in proper folder
+
+``
+cd /workspace/workshop-pulsar/pulsar-demo
+```
+
+- Run the consumer. You should now have both Producer and Consumer in the same windows.
 
 ```bash
 mvn exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarConsumer
 ```
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-6-dual.png?raw=true)
+
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-17-consumer.png?raw=true)
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-18-both.png?raw=true)
