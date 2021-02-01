@@ -25,11 +25,11 @@ Make sure to chose a password with minimum 8 characters, containing upper and lo
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-02-createdb1.png?raw=true)
 
-- On screen 2 you will provide keys to setup you DB
+- On screen 2 you will provide keys to setup your DB
 
 | Property  | Value|
 |---|---|
-| **Database Name** | Use the name you like it is not part of the connection URL. we chose `freetierDb` |
+| **Database Name** | Use the name you like, it is not part of the connection URL. We chose `freetierDb` |
 | **Keyspace Name** | `pulsar` to make things simple in settings |
 | **Database User Name** | `astraUser` |
 | **Database User password** | `astraPassword1`, note that a password must have a number and a minimum of 8 characters |
@@ -40,17 +40,17 @@ Make sure to chose a password with minimum 8 characters, containing upper and lo
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-04-createdb3.png?raw=true)
 
-- You know the Db is ready when the dot is green and the status move to `Active` you can then click `CONNECT`.
+- You know the Db is ready when the dot is green and the status switches to `Active`. You can then click `CONNECT`.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-05-createdb4.png?raw=true)
 
-- Select `SUMMARY` tab to visualise all metadata of your Astra, Cassandra, instance.
+- Select the `SUMMARY` tab to visualise all metadata of your Astra, Cassandra, instance.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-06-summary.png?raw=true)
 
 #### ✅ STEP 3: Create a table
 
-- Select tab `CQLConsole` to see the `cqlsh` command line interface (cli). You might notice that there is no need to provide credentials, it is handled automatically for use and this is it the reason why the user name is `token`
+- Select the `CQLConsole` tab to see the `cqlsh` command line interface (cli). You might notice that there is no need to provide credentials, it is handled automatically for use and this is the reason why the user name is `token`
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-07-cqlconsole1.png?raw=true)
 
@@ -91,9 +91,9 @@ SELECT id,value FROM pulsar.products;
 
 #### ✅ STEP 4: Download the cloud secure bundle
 
-Alright, your database is set and ready to receive messages from Pulsar, yet but we need to download credentials locally to do so.
+Alright, your database is set and ready to receive messages from Pulsar, but we need to download credentials locally to do so.
 
-To connect to ASTRA DB there are multiple ways: Drivers, Rest API, Document API, GraphQl QPI, Dataloader, Spark Connector...etc. The Pulsar component leverages on the Cassandra Java Drivers (pulsar is written in JAVA) and as such we need the secure bundle.
+To connect to ASTRA DB there are multiple ways: Drivers, Rest API, Document API, GraphQl QPI, Dataloader, Spark Connector...etc. The Pulsar component leverages the Cassandra Java Drivers (pulsar is written in JAVA) and as such we need the secure bundle.
 
 - Select the `Connect` TAB, then pick the JAVA language and finally download the ZIP.  
 
