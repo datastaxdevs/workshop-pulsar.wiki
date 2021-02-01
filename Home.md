@@ -4,7 +4,7 @@
 
 ## 📘 Prerequisites
 
-- During this session we will run different labs **without need for you to install anything** by using multiple free Software as a Service (Saas) cloud platforms.
+- During this session we will run different labs **without the need for you to install anything** by using multiple free Software as a Service (Saas) cloud platforms.
 
 - To use those solutions you will need to signup with a **GITHUB Account.**
 
