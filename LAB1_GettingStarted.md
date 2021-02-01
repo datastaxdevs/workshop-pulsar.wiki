@@ -65,7 +65,7 @@ In this **Run Pulsar** screen it is now time to start Pulsar. Please wait for Pu
 
 #### ✅ STEP 6: Browse the Cluster
 
-Here you will use the `pulsar-admin` tool. Note that You will get some warning `Warning: Nashorn engine is planned to be removed from a future JDK release`, this is expected and not harmful. Narshorn is a javascript engine that have been introduced in JDK9 but will be deprecated. It is too hard to maintain as the ECMA script specifications move fast and `GraalVM'JS` implementation is fast enough. [source](https://jaxenter.com/nashorn-javascript-engine-deprecated-145320.html)
+Here you will use the `pulsar-admin` tool. Note that You will get some warning `Warning: Nashorn engine is planned to be removed from a future JDK release`, this is expected and not harmful. Nashorn is a javascript engine that have been introduced in JDK9 but will be deprecated. It is too hard to maintain as the ECMA script specifications move fast and `GraalVM'JS` implementation is fast enough. [source](https://jaxenter.com/nashorn-javascript-engine-deprecated-145320.html)
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-6.png?raw=true)
 
