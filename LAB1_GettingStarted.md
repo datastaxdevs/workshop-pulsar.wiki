@@ -109,7 +109,7 @@ Here you will use the `pulsar-admin` tool. Note that You will get some warning `
 
 <p align="center">
 <a href="https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB2_Kesque">
- <img src="https://dabuttonfactory.com/button.png?t=Move+To+LAB2&f=Calibri-Bold&ts=20&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+ <img src="https://dabuttonfactory.com/button.png?t=Move+To+lab2+KESQUE&f=Calibri-Bold&ts=20&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
 
