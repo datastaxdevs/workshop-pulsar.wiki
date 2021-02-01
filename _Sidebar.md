@@ -7,8 +7,10 @@
 2. [Create a Tenant](LAB2_Kesque#-step-2-create-a-tenant)
 3. [Discover your cluster](LAB2_Kesque#-step-3-discover-your-cluster)
 4. [Create a topic](LAB2_Kesque#-step-4-create-a-topic)
-5. [Create a Producer](LAB2_Kesque#-step-5-create-a-producer)
-6. [Create a Consumer](LAB2_Kesque#-step-6-create-a-consumer)
+5. [Retrieve your token](LAB2_Kesque#-step-5-retrieve-your-authentication-token
+6. [Create a producer](LAB2_Kesque#-step-6-create-a-producer-in-java
+7. [Show messages in the UI](LAB2_Kesque#-step-7-messages-in-the-user-interface
+8. [Create a consumer](LAB2_Kesque#-step-8-create-a-consumer-in-java
 
 **🛢️ [III - Datastax Astra](https://github.com/clun/astra-sdk-java/wiki/LAB3_Astra)**
 1. [Create your instance](#)
