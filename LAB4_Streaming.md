@@ -4,7 +4,7 @@
 
 2. In the `SINKS` box select `cassandra-enhanced`, you might notice than Pulsar already manage a lot of different technologies. Today we will use the SINK implemented by Datastax.
 
-3. In field `cloud.secureConnectBundle` upload the secureBundle zip file you downloaded on previous lab.
+3. In field `cloud.secureConnectBundle` upload the secureBundle zip file **you downloaded on previous lab**.
 
 4. In field `auth.username` provide the astra user name **`astraUser`**
 
@@ -14,13 +14,25 @@ This is what it looks like on the user interface:
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-01-addsink1.png?raw=true)
 
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-02-addsink2.png?raw=true)
+6. In field `topics` provide the topic name we created **`astra`**
+
+7. Set field `verbose` to **`true`**, it is useful for the logs.
+
+8. Click on the banner `click for extra settings` and create some keys
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-03-addsink3.png?raw=true)
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-04-addsink4.png?raw=true)
 
+9. Disable Auto Ack
+
+10. Provide Topic name
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-02-addsink2.png?raw=true)
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-05-addsink5.png?raw=true)
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-02-addsink2.png?raw=true)
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-06-created1.png?raw=true)
 
