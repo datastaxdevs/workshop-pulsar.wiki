@@ -57,13 +57,13 @@ Make sure to chose a password with minimum 8 characters, containing upper and lo
 - Enter the command `describe keyspaces` to see a list of available keyspaces. You find the one we created `pulsar` and system ones.
 
 ```sql
-describe keyspaces
+describe keyspaces;
 ```
 
 - Select the `pulsar` keyspace with the Cassandra Query Language (CQL) `USE` instruction. It will useful to avoid us always providing the keyspace name as a prefix in our commands.
 
 ```sql
-use pulsar
+use pulsar;
 ```
 
 - We are now ready to create a table that matches the fields of our JSON. We will call this table `products`
@@ -72,7 +72,7 @@ use pulsar
 CREATE TABLE pulsar.products (
     id text PRIMARY KEY,
     description text
-) 
+);
 ```
 
 - This is what your console should look like
@@ -82,7 +82,7 @@ CREATE TABLE pulsar.products (
 - To list values in the table we will use the following CQL Statement
 
 ```sql
-SELECT id,value FROM pulsar.products;
+SELECT id,description FROM pulsar.products;
 ```
 
 - This is what your console should look like
