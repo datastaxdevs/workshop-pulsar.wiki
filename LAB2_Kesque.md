@@ -108,7 +108,7 @@ To retrieve your token click `Credentials` in the left menu. Then, locate the ba
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-14-token.png?raw=true)
 
-#### ✅ STEP 6: Create a producer
+#### ✅ STEP 6: Create a producer in JAVA
 
 Select t item `Codes Samples` in the left menu to find codes to create producer and consumer in multiple languages. For the demo we are using `JAVA` but if you feel confident you can use the language of your choice *(we won't provide solutions)*
 
@@ -147,13 +147,13 @@ pulsarProducer = pulsarClient
   .create();
 ```
 
-- Execute the following command to run the producer:
+- Execute the following command to run the producer. `SimplePulsarProducer` will send a random message per second until it is stopped with `(CTL+C)`
 
 ```bash
 mvn compile exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarProducer 
 ```
 
-Expected output in the console:
+*Expected output in the console:*
 
 ```
 [INFO] - Configuration has been loaded successfully
@@ -162,18 +162,31 @@ Expected output in the console:
 [PRODUCER] -  Message a7bdba3f-975f-4345-986f-d2b327349c5a sent
 ```
 
-Expected output in the user interface
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-16-producer.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-3-logproducer.png?raw=true)
 
-#### ✅ STEP 6: Create a consumer
+- In the Kesque user interface you can open the `Topics` details and see the producer is now there and size of the topic is on the rise.
 
-```bash
-mvn exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarConsumer
-```
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-16-producer1.png?raw=true)
 
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-17-consumer.png?raw=true)
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-18-both.png?raw=true)
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-19-subscription.png?raw=true)
+- Click `details` to see more
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-17-producer2.png?raw=true)
+
+- Click `Producers` to list producers and see our little job. 
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-18-producer3.png?raw=true)
+
+- Click `Schema`. Very cool message schema has been created with our first messages. The validation is not enabled but it will be helpful when it comes to map this messages into the database.
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-19-producer4.png?raw=true)
+
+#### ✅ STEP 7: Messages in the User Interface
+
+we know messages are coming it is now time to read them.
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-webclient-1.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-webclient-2.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-webclient-3.png?raw=true)
 
 ```json
 {
@@ -187,10 +200,23 @@ mvn exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarConsumer
 }
 ```
 
-#### ✅ STEP 7: Producer and consumer 
+
+#### ✅ STEP 8: Create a consumer in JAVA
+
+```bash
+mvn exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarConsumer
+```
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-17-consumer.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-18-both.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-19-subscription.png?raw=true)
+
+
+
+🚀🚀 Great ! 🚀🚀 This is it for lab2. You now know how to produce and consume messages from Kesque. In next Lab we will create a database to store all this nice messages.
 
 <p align="center">
 <a href="https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB3_Astra">
- <img src="https://dabuttonfactory.com/button.png?t=Move+to+lab3&f=Calibri-Bold&ts=20&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+ <img src="https://dabuttonfactory.com/button.png?t=Move+to+lab3+ASTRA&f=Calibri-Bold&ts=20&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
 </a>
 </p>
