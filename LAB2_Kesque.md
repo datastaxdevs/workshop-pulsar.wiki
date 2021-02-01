@@ -20,7 +20,7 @@ Register using existing account such as LinkedIn, Github, Twitter or create a ne
 
 As you have no tenant yet you will be redirected to the tenant creation page. 
 
-- For the tenant name you can pick what you like, i chose `kesque-astra-demo`, then **click `NEXT`**
+- For the tenant name you can pick what you like, I chose `kesque-astra-demo`, then **click `NEXT`**
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-02-createtenant1.png?raw=true)
 
@@ -32,11 +32,11 @@ As you have no tenant yet you will be redirected to the tenant creation page.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-04-createtenant3.png?raw=true)
 
-- You got a summary screen, if you are ok with the values **click `Confirm`**
+- You get a summary screen, if you are ok with the values **click `Confirm`**
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-05-createtenant4.png?raw=true)
 
-- Once ready. your get the following page, **click `Let's GO`**
+- Once ready. you get the following page, **click `Let's GO`**
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-06-createtenant5.png?raw=true)
 
@@ -44,7 +44,7 @@ As you have no tenant yet you will be redirected to the tenant creation page.
 
 Let's open the different items in menu on the left to list which objects have been created for us. (*SPOILER ALERT:it might be the same as we use for the **LAB1**)*
 
-- Click the item `Dashboard` in the left menu. The dashboard shows you that we picked the datacenter `uswest2-AWS` and reminds the name of your tenant (for me `kesque-astra-demo`)
+- Click the item `Dashboard` in the left menu. The dashboard shows you that we picked the datacenter `uswest2-AWS` and reminds you of the name of your tenant (for me `kesque-astra-demo`)
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-07-dashboard.png?raw=true)
 
@@ -110,11 +110,11 @@ To retrieve your token click `Credentials` in the left menu. Then, locate the ba
 
 #### ✅ STEP 6: Create a producer in JAVA
 
-Select t item `Codes Samples` in the left menu to find codes to create producer and consumer in multiple languages. For the demo we are using `JAVA` but if you feel confident you can use the language of your choice *(we won't provide solutions)*
+Select the item `Codes Samples` in the left menu to find codes to create producer and consumer in multiple languages. For the demo we are using `JAVA` but if you feel confident you can use the language of your choice *(we won't provide solutions)*
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-15-codesample.png?raw=true)
 
-We need you to execute a bit of Java, you need an IDE. We will use [Gitpod](https://www.gitpod.io/). It is an IDE 100% online based on Eclipse Theia. To initialize your environment simply click on the button below *(CTRL + Click to open in new tab)* You will be asked for your github account.
+We need you to execute a bit of Java, you need an IDE. We will use [Gitpod](https://www.gitpod.io/). It is a  100% online IDE based on Eclipse Theia. To initialize your environment simply click on the button below *(CTRL + Click to open in new tab)* You will be asked for your github account.
 
 [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/DataStax-academy/workshop-pulsar)
 
