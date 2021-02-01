@@ -194,7 +194,7 @@ We know messages are coming, it is now time to show them. To do so we will use..
 | **TOPIC TYPE** | `persistent` |
 | **CONSUMER TOPIC** | `astra` |
 | **SUBSCRIPTION TYPE** | `shared` |
-| **KEY** | *let it blank* |
+| **KEY** | *leave it blank* |
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-20-webclient-1.png?raw=true)
 
@@ -202,10 +202,10 @@ We know messages are coming, it is now time to show them. To do so we will use..
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-21-webclient-2.png?raw=true)
 
-- You can copy paste one of the message in the area `YOUR MESSAGE` and click `SEND` the message will appear both as produced and consumed with different colors.
+- You can copy paste one of the messages in the area `YOUR MESSAGE` and click `SEND` the message will appear both as produced and consumed with different colors.
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-22-webclient-3.png?raw=true)
 
-- (OPTIONAL) You can go back to the topic details page ask detailed in `STEP6`  and list consumers and subscriptions
+- (OPTIONAL) You can go back to the topic details page as detailed in `STEP6`  and list consumers and subscriptions
 
 #### ✅ STEP 8: Create a consumer in JAVA
 
