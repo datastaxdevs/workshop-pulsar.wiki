@@ -110,7 +110,7 @@ To retrieve your token click `Credentials` in the left menu. Then, locate the ba
 
 #### ✅ STEP 6: Create a producer in JAVA
 
-Select the item `Codes Samples` in the left menu to find codes to create producer and consumer in multiple languages. For the demo we are using `JAVA` but if you feel confident you can use the language of your choice *(we won't provide solutions)*
+Select the item `Code Samples` in the left menu to find code to create producer and consumer in multiple languages. For the demo we are using `JAVA` but if you feel confident you can use the language of your choice *(we won't provide solutions)*
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-15-codesample.png?raw=true)
 
@@ -120,17 +120,17 @@ We need you to execute a bit of Java, you need an IDE. We will use [Gitpod](http
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-1-home.png?raw=true)
 
-- In the left panel (EXPLORER) locate the file `application.properties` in folder `src/main/resources`. Open the file but and replace the authentication token with the one you have in your clipboard (CTRL+V).
+- In the left panel (EXPLORER) locate the file `application.properties` in folder `src/main/resources`. Open the file and replace the authentication token with the one you have in your clipboard (CTRL+V).
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-2-conf.png?raw=true)
 
-Open the class `com.datastax.pulsar.SimplePulsarProducer` and check that the code match the sample codes provided in the user interface. You might notice multiple differences:
+Open the class `com.datastax.pulsar.SimplePulsarProducer` and check that the code matches the sample code provided in the user interface. You might notice multiple differences:
 
-- We loaded properties into an object called `DemoKesqueConfiguration`. It can be reuse in the multiple code samples we will execute.
+- We load properties into an object called `DemoKesqueConfiguration`. It can be reused in the multiple code samples we will execute.
 
 - We send a structured Object (`DemoBean`) and not a basic nor a JSON string because we want to work with a Schema. The producer is clever enough to marshall and unmarshall beans based on this JSON schema.
 
-- We used as less third party dependencies as possible to keep the code focused on Pulsar only. The `pom.xml` is empty.
+- We use as few third party dependencies as possible to keep the code focused on Pulsar only. The `pom.xml` is empty.
 
 ```java
 pulsarClient = PulsarClient.builder()
@@ -164,15 +164,15 @@ mvn compile exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarProducer
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-3-logproducer.png?raw=true)
 
-- In the `Kesque` user interface you can open the `Topics` details and see the producer is now there and size of the topic is on the rise. Then click **`details`** to see more
+- In the `Kesque` user interface you can open the `Topics` details and see the producer is now there and the size of the topic is on the rise. Click **`details`** to see more
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-16-producer1.png?raw=true)
 
-- You can notice here more information is displayed like schema informations or gauges. Then click **`Producers`** to list producers 
+- You can notice here more information is displayed like schema information or gauges. Click **`Producers`** to list producers 
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-17-producer2.png?raw=true)
 
-- This is our little job running. Then click **`Schemas`** to list schemas.
+- This is our little job running. Click **`Schemas`** to list schemas.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-18-producer3.png?raw=true)
 
