@@ -10,7 +10,7 @@
 
 - Take a minute to look the menu here on the right, those are all the LABS and steps we will cover, use it to jump to the proper section or come back.
 
-Ready?
+Ready?  Let's get started!
 
 <p align="center">
 <a href="https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB1_GettingStarted">
