@@ -66,23 +66,45 @@ Let's open the different items in menu on the left to list which objects have be
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-11-topic1.png?raw=true)
 
-- Provide the topic name. We recommend to use **`astra`**, it will be easier for mapping definition later. Then **Click OK**. There is no need here to check the *Partitioned* checkbox as in the free tier we are working on a single datacenter/namespace.
+- Provide topic name. We recommend to use **`astra`** it will be easier for mapping definition later. There is no need to check the *Partitioned* checkbox as in the free tier we are working on a single datacenter/namespace. **Click OK**. 
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-12-topic2.png?raw=true)
 
-- The topic is now created and you can see that it has no producer, nor consumer. Let's change that.
+- The topic is now created and you can note that it has no producer, nor consumer. **Let's change that.**
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-13-topic3.png?raw=true)
 
+*Above, sample output no actions required*
+
 #### ✅ STEP 5: Create a Producer
 
-To connect to Kesque service you need 3 things:
+To connect to **Kesque** service you need 3 things:
 
-- A **Service URL** based on the datacenter name `pulsar+ssl://uswest2.aws.kafkaesque.io:6651`. Note that we are using the pulsar binary protocol but HTTP *(https://uswest2.aws.kafkaesque.io:8085)* and websockets *(wss://uswest2.aws.kafkaesque.io:8001)* are also available (cf dashboard screen).
+- A **Service URL** based on the datacenter name `pulsar+ssl://uswest2.aws.kafkaesque.io:6651`. 
 
-- The **topic URL** that will will build with the following pattern `persistent://<tenant_name>/<datacenter_name>/<topic_name>` 
+```
+ℹ️ We are using the pulsar binary protocol but HTTP(https://uswest2.aws.kafkaesque.io:8085)
+and websockets (wss://uswest2.aws.kafkaesque.io:8001) are also available 
+(cf dashboard screen).
+```
 
-- An **Authentication token**. To retrieve this one click the item `Credentials` in the left menu. Then click the banner `Click to show connect token`. You can copy the value of the token in your clipboard or in a file somewhere on your machine.
+- The **topic URL** that will will build with the following pattern:
+
+```
+persistent://<tenant_name>/<datacenter_name>/<topic_name>
+```
+
+- An **Authentication token**. 
+
+To retrieve this one click the item `Credentials` in the left menu. Then click the banner `Click to show connect token`. You can copy the value of the token in your clipboard using the ellipsis on the right. **For me** the authentication token looks like:
+
+```
+eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJrZXNxdWUtYXN0cmEtZGVtby1jbGllbnQtNjAxNWRmODViODU5OCJ9.
+m_FIe8kDrxUVPafsEyosLlnqllu5x7arDYeI7h9ag3GxCRrTELI_x9eTbfZ3TPdlI_i9m7Beu0VXsHLIt7u2Ji
+hqvOXNUPqduKxs7y4_P3k0VfYOy3r8d9NRKParbNbVJqES_BsfF6DFOZIu1tdRAoitVQxbfLN42LgwqM3R8IBn
+xpjJyGRjJA6VzPeh5QfZPtNLccqL_7Pt97tbL2YC9mYTFagSV68zsDEWbmRApkfzbMV5tgQuJZH4QBh_jHa9xs
+TdWy5Adxkfv-ch_gAzhqnAOdnsY6SiimYJ2nlsiDfSL6-3jIJasJ2QAplk8TBumpRJN6SP4cAry6WWQSYvQ
+```
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-14-token.png?raw=true)
 
@@ -90,7 +112,45 @@ To connect to Kesque service you need 3 things:
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-15-codesample.png?raw=true)
 
- 
+- To work with Java we will use [Gitpod](https://www.gitpod.io/). It is an IDE 100% online based on Eclipse Theia. To initialize your environment simply click on the button below *(CTRL + Click to open in new tab)* You will be asked for you github account.
+
+[![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/DataStax-academy/workshop-pulsar)
+
+- One the project and locate the file `application.properties` in the folder `src/main/resources`
+
+```ini
+# ---------------------------------------
+# Configuration of your Kesque tenant
+# ---------------------------------------
+kesque.service_url=pulsar+ssl://uswest2.aws.kafkaesque.io:6651
+kesque.tenant_name=kesque-astra-demo
+kesque.namespace=local-uswest2-aws
+kesque.topic_name=astra
+kesque.authentication_token=<Your token>
+```
+
+Open the class `com.datastax.pulsar.SimplePulsarProducer` and check that the code match the sample codes provided in the user interface. You might notice multiple differences:
+
+- We loaded the properties in an object called `DemoKesqueConfiguration`. It can be reuse in multiple code we will execute.
+
+- We send a structured Object (named `DemoBean`) and not a basic String or a JSON string. The producer is clever enough to marchall and unmarshall beans based on a schema.
+
+- We used as less third party dependencies as possible to keep the code focused on Pulsar only,
+
+```java
+```
+
+- Execute the following class to run the producer:
+
+```bash
+mvn exec:java -DmainClass=com.datastax.pulsar.SimplePulsarProducer
+```
+
+Expected output in the console
+```
+```
+
+Expected output in the user interface
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-16-producer.png?raw=true)
 
 #### ✅ STEP 6: Create a consumer
@@ -101,31 +161,20 @@ To connect to Kesque service you need 3 things:
 
 ```json
 {
-"type": "record",
-"name": "MyBean",
-"namespace": "com.datastax.pulsar.pulsar_demo.MyProducer",
-"fields": [
-{
-"name": "id",
-"type": [
-"null",
-"string"
-],
-"default": null
-},
-{
-"name": "value",
-"type": [
-"null",
-"string"
-],
-"default": null
-}
-]
+  "type": "record",
+  "name": "MyBean",
+  "namespace": "com.datastax.pulsar.pulsar_demo.MyProducer",
+  "fields": [
+    { "name": "id", "type": ["null","string"],"default": null},
+    { "name": "value", "type": ["null", "string"], "default": null}
+  ]
 }
 ```
 
-## 6. Send messages from User interface
+#### ✅ STEP 7: Producer and consumer 
 
-
-Move to LAB3
+<p align="center">
+<a href="https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB3_Astra">
+ <img src="https://dabuttonfactory.com/button.png?t=Move+to+lab3&f=Calibri-Bold&ts=20&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+</a>
+</p>
