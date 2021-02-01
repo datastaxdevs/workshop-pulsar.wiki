@@ -13,31 +13,51 @@ Make sure to chose a password with minimum 8 characters, containing upper and lo
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-01-signin.png?raw=true)
 
+#### ✅ STEP 2: Create your instance
+
+- Fill the creation form using the provided values
+
+| Property  | Values|
+|---|---|
+| **Plan** | Pick free plan (AND NOT SERVERLESS, as of today it is still in beta version) |
+| **Cloud provider** | Pick `Google Cloud` - GCP is the only one available in free tier for price reasons. Note that with paid Db you can use any cloud providers and you can also do [VPC peering](https://docs.aws.amazon.com/vpc/latest/peering/what-is-vpc-peering.html) with them.  |
+| **Select the region** | This is the region where your database will reside physically (choose one close to you or your users). For people in EMEA please use `europe-west1` idea here is to reduce latency. |
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-02-createdb1.png?raw=true)
+
+- On screen 2 you will provide keys to setup you DB
+
+| Property  | Value|
+|---|---|
+| **Database Name** | Use the name you like it is not part of the connection URL. we chose `freetierDb` |
+| **Keyspace Name** | `pulsar` to make things simple in settings |
+| **Database User Name** | `astraUser` |
+| **Database User password** | `astraPassword1`, note that a password must have a number and a minimum of 8 characters |
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-03-createdb2.png?raw=true)
 
+- Database creation will be pending for a minute or two with the orange dot and the status `Pending`
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-04-createdb3.png?raw=true)
+
+- You know the Db is ready when the dot is green and the status move to `Active`
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-05-createdb4.png?raw=true)
 
+- You can now click `CONNECT` 
 
-#### ✅ STEP 2: Create and configuration your instance (1)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-06-summary.png?raw=true)
 
-- Choose the **free plan** (**DO NOT CHOOSE FREE SERVERLESS**, as of today it is still in alpha version). 
+#### ✅ STEP 3: Create a table
 
-- The **cloud provider** has been chosen for you (GCP is the only one available in free tier for price reasons).
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-07-cqlconsole1.png?raw=true)
 
-- **Select the region**: This is the region where your database will reside physically (choose one close to you or your users). For people in EMEA please use `europe-west1` idea here is to reduce latency.
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-08-cqlconsole2.png?raw=true)
 
-- ** Click `Configure Database`**
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-09-cqlconsole3.png?raw=true)
 
-![my-pic](https://github.com/DataStax-Academy/battlestax/blob/master/tutorial/creatastra-1.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-10-securebundle.png?raw=true)
 
-You now show a new screen You will find below which values to enter for each field.
-
-![my-pic](https://github.com/DataStax-Academy/battlestax/blob/master/tutorial/creatastra-2.png?raw=true)
-- **Fill in the database name** - `myFreetierDb.` While Astra allows you to fill in these fields with values of your own choosing, please follow our reccomendations to make the rest of the exercises easier to follow. If you don't, you are on your own! :)<br/>- **Fill in the keyspace name** - `battlestax`. It's really important that you use the name battlestax here in order for all the exercises to work well. We realize you want to be creative, but please just roll with this one today.<br/>- **Fill in the Database User name** - `battle_user`. Note the user name is case-sensitive. Please use the case we suggest here.<br/>- **Fill in the password** - `battle_password1`. Fill in both the password and the confirmation fields. Note that the password is also case-sensitive. Please use the case we suggest here.<br/>- **Create the database**. Review all the fields to make sure they are as shown, and click the **`Create Database`** button.<br/><br/>You will see your new database `Pending` in the Dashboard.<br/>![my-pic](https://github.com/DataStax-Academy/battlestax/blob/master/tutorial/creatastra-3.png?raw=true)<br/><br/>The status will change to `Active` when the database is ready, this will only take 2-3 minutes. You will also receive an email when it is ready.<br/></details>|
 
 ```sql
 describe keyspaces
@@ -58,6 +78,14 @@ CREATE TABLE pulsar.products (
 SELECT id,value FROM pulsar.products;
 ```
 
+#### ✅ STEP 4: Download the cloud secure bundle
 
 
+👏👏 Bravo ! 👏👏 This is it for `lab3`. You have a database and a table ready to receive messages.
+
+<p align="center">
+<a href="https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB4_Streaming">
+ <img src="https://dabuttonfactory.com/button.png?t=Move+to+lab4+STREAMING&f=Calibri-Bold&ts=20&tc=fff&hp=45&vp=20&c=11&bgt=unicolored&bgc=15d798" />
+</a>
+</p>
 
