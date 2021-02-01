@@ -231,14 +231,19 @@ mvn exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarConsumer
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-6-dual.png?raw=true)
 
+- Go back to Kesque UI, select `Topics` in the menu and look at the `astra` topics.
 
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-17-consumer.png?raw=true)
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-18-both.png?raw=true)
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-19-subscription.png?raw=true)
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-23-topic.png?raw=true)
 
+- In the astra topic view click **`DETAILS`**. Then looks for tabs `Consumers` and `Subscriptions` it should look like for the consumer:
 
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-24-consumer.png?raw=true)
 
-🚀🚀 Great ! 🚀🚀 This is it for lab2. You now know how to produce and consume messages from Kesque. In next Lab we will create a database to store all this nice messages.
+- And for the subscriptions. Note that the subscription won't go away even if you kill the consumer (on the contrary of producers and consumers) so when done you may want to delete subscriptions from here.
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-25-subscription.png?raw=true)
+
+👏👏 Bravo ! 👏👏 This is it for `lab2`. You know how to produce and consume messages from **Kesque**. In next Lab we will create a database to store all those funny messages.
 
 <p align="center">
 <a href="https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB3_Astra">
