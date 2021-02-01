@@ -16,16 +16,15 @@
 8. [Create a consumer](LAB2_Kesque#-step-8-create-a-consumer-in-java)
 
 **🛢️ [III - Datastax Astra](LAB3_Astra)**
-1. [Create your instance](#)
-2. [Create a keyspace](#)
-3. [Create a table](#)
-4. [Download the bundle](#)
+1. [Create your account](LAB3_Astra#-step-1-register-to-astra-service)
+2. [Create a Database](LAB3_Astra#-step-2-create-your-instance)
+3. [Create a table](LAB3_Astra#-step-3-create-a-table)
+4. [Download the bundle](LAB3_Astra#-step-4-download-the-cloud-secure-bundle)
 
 **📊 [IV - Event Streaming](LAB4_Streaming)**
 1. [Create a sink](#)
 2. [Check result in Astra](#)
 3. [Check result in Studio](#)
-4. [Run the stock demo](#)
 
 **🛠️ [V - Resources](LAB5_Resources)**
 1. [Slides](#)
