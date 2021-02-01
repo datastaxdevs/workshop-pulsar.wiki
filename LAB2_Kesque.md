@@ -76,11 +76,11 @@ Let's open the different items in menu on the left to list which objects have be
 
 *Above, sample output no actions required*
 
-#### ✅ STEP 5: Create a Producer
+#### ✅ STEP 5: Retrieve your Authentication Token
 
-To connect to **Kesque** service you need 3 things:
+To create a producer or consumer to connect to **Kesque** service you need 3 paramters:
 
-- A **Service URL** based on the datacenter name `pulsar+ssl://uswest2.aws.kafkaesque.io:6651`. 
+- A **Service URL** based on the datacenter name, here it will be `pulsar+ssl://uswest2.aws.kafkaesque.io:6651`. 
 
 ```
 ℹ️ We are using the pulsar binary protocol but HTTP(https://uswest2.aws.kafkaesque.io:8085)
@@ -88,15 +88,13 @@ and websockets (wss://uswest2.aws.kafkaesque.io:8001) are also available
 (cf dashboard screen).
 ```
 
-- The **topic URL** that will will build with the following pattern:
+- The **topic URL** built with the following pattern
 
 ```
 persistent://<tenant_name>/<datacenter_name>/<topic_name>
 ```
 
-- An **Authentication token**. 
-
-To retrieve this one click the item `Credentials` in the left menu. Then click the banner `Click to show connect token`. You can copy the value of the token in your clipboard using the ellipsis on the right. **For me** the authentication token looks like:
+- An **Authentication token**, it is a long string of alphanumeric characters. **For me** the authentication token looks like:
 
 ```
 eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJrZXNxdWUtYXN0cmEtZGVtby1jbGllbnQtNjAxNWRmODViODU5OCJ9.
@@ -106,48 +104,62 @@ xpjJyGRjJA6VzPeh5QfZPtNLccqL_7Pt97tbL2YC9mYTFagSV68zsDEWbmRApkfzbMV5tgQuJZH4QBh_
 TdWy5Adxkfv-ch_gAzhqnAOdnsY6SiimYJ2nlsiDfSL6-3jIJasJ2QAplk8TBumpRJN6SP4cAry6WWQSYvQ
 ```
 
+To retrieve your token click `Credentials` in the left menu. Then, locate the banner `Click to show connect token`. You can copy the value of the token in your clipboard using the ellipsis on the right. 
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-14-token.png?raw=true)
 
-- Click the item `Codes Samples` in the left menu. There you find instructions to create producer and consumer in multiple languages. I pick JAVA because this is where I am the more at ease but you can try with another language (we won't provide code for those)
+#### ✅ STEP 6: Create a producer
+
+Select t item `Codes Samples` in the left menu to find codes to create producer and consumer in multiple languages. For the demo we are using `JAVA` but if you feel confident you can use the language of your choice *(we won't provide solutions)*
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-15-codesample.png?raw=true)
 
-- To work with Java we will use [Gitpod](https://www.gitpod.io/). It is an IDE 100% online based on Eclipse Theia. To initialize your environment simply click on the button below *(CTRL + Click to open in new tab)* You will be asked for you github account.
+We need you to execute a bit of Java, you need an IDE. We will use [Gitpod](https://www.gitpod.io/). It is an IDE 100% online based on Eclipse Theia. To initialize your environment simply click on the button below *(CTRL + Click to open in new tab)* You will be asked for your github account.
 
 [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/DataStax-academy/workshop-pulsar)
 
-- One the project and locate the file `application.properties` in the folder `src/main/resources`
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-1-home.png?raw=true)
 
-```ini
-# ---------------------------------------
-# Configuration of your Kesque tenant
-# ---------------------------------------
-kesque.service_url=pulsar+ssl://uswest2.aws.kafkaesque.io:6651
-kesque.tenant_name=kesque-astra-demo
-kesque.namespace=local-uswest2-aws
-kesque.topic_name=astra
-kesque.authentication_token=<Your token>
-```
+- In the left panel (EXPLORER) locate the file `application.properties` in folder `src/main/resources`. Open the file but and replace the authentication token with the one you have in your clipboard (CTRL+V).
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-2-conf.png?raw=true)
 
 Open the class `com.datastax.pulsar.SimplePulsarProducer` and check that the code match the sample codes provided in the user interface. You might notice multiple differences:
 
-- We loaded the properties in an object called `DemoKesqueConfiguration`. It can be reuse in multiple code we will execute.
+- We loaded properties into an object called `DemoKesqueConfiguration`. It can be reuse in the multiple code samples we will execute.
 
-- We send a structured Object (named `DemoBean`) and not a basic String or a JSON string. The producer is clever enough to marchall and unmarshall beans based on a schema.
+- We send a structured Object (`DemoBean`) and not a basic nor a JSON string because we want to work with a Schema. The producer is clever enough to marshall and unmarshall beans based on this JSON schema.
 
-- We used as less third party dependencies as possible to keep the code focused on Pulsar only,
+- We used as less third party dependencies as possible to keep the code focused on Pulsar only. The `pom.xml` is empty.
 
 ```java
+pulsarClient = PulsarClient.builder()
+  .serviceUrl(conf.getServiceUrl())
+  .authentication(AuthenticationFactory.token(conf.getAuthenticationToken()))
+  .build();
+            
+pulsarProducer = pulsarClient
+  .newProducer(Schema.JSON(DemoBean.class))
+  .topic("persistent://" 
+     + conf.getTenantName() + "/" 
+     + conf.getNamespace() + "/" 
+     + conf.getTopicName())
+  .create();
 ```
 
-- Execute the following class to run the producer:
+- Execute the following command to run the producer:
 
 ```bash
-mvn exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarProducer 
+mvn compile exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarProducer 
 ```
 
-Expected output in the console
+Expected output in the console:
+
 ```
+[INFO] - Configuration has been loaded successfully
+[PRODUCER] -  Message e08f1b9a-de38-4e27-9491-1ec24f7c08c8 sent
+[PRODUCER] -  Message 219ad632-59a5-4054-8ad9-e0b6c91209da sent
+[PRODUCER] -  Message a7bdba3f-975f-4345-986f-d2b327349c5a sent
 ```
 
 Expected output in the user interface
