@@ -1,5 +1,17 @@
 #### ✅ STEP 1: Create a sink
 
+1. Select **`Sinks > Add`** in the menu on the left side
+
+2. In the `SINKS` box select `cassandra-enhanced`, you might notice than Pulsar already manage a lot of different technologies. Today we will use the SINK implemented by Datastax.
+
+3. In field `cloud.secureConnectBundle` upload the secureBundle zip file you downloaded on previous lab.
+
+4. In field `auth.username` provide the astra user name **`astraUser`**
+
+5. In field `auth.password` provide the astra user name **`astraPassword1`**
+
+This is what it looks like on the user interface:
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-01-addsink1.png?raw=true)
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-02-addsink2.png?raw=true)
