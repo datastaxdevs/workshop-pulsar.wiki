@@ -23,7 +23,7 @@ Please give us a 👍 in the youtube chat when you are done.
 
 #### ✅ STEP 1: Open Scenario
 
-In a new tab (right-click or ctrl-click on Mac when opening the link) to open pulsar scenarios page [https://www.katacoda.com/datastax/courses/pulsar](https://www.katacoda.com/datastax/courses/pulsar){:target="_blank" rel="noopener"} created by Datastax teams. There, select the first scenario. ***Getting Started with Apache Pulsar™*** by clicking on `Start Scenario` button.
+In a new tab (right-click or ctrl-click on Mac when opening the link) to open pulsar scenarios page [https://www.katacoda.com/datastax/courses/pulsar](https://www.katacoda.com/datastax/courses/pulsar) created by Datastax teams. There, select the first scenario. ***Getting Started with Apache Pulsar™*** by clicking on `Start Scenario` button.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-1.png?raw=true)
 
