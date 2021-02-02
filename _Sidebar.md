@@ -3,7 +3,7 @@
 **🏁 [I - Getting Started](https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB1_GettingStarted)**
 1. [Open Katacoda](LAB1_GettingStarted#-open-scenario)
 2. [Start Scenario](LAB1_GettingStarted#-start-scenario)
-3. [Run Scenario](LAB1_GettingStarted#-step-1-configure-pulsar)
+3. [Run Scenario](LAB1_GettingStarted#-step-1-install-pulsar)
 
 **📩 [II - Kesque.com](LAB2_Kesque)**
 1. [Create your account](LAB2_Kesque#-step-1-sign-up-to-kesquecom) 
