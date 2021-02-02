@@ -1,5 +1,6 @@
 # 🎓 LAB4 - Streaming from Pulsar to Cassandra
 
+<img src="https://static.kafkaesque.io/wp-content/uploads/2020/06/kesque_logo.svg" width="250" />  _ **`==================>`** _
 <img src="https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-00-logo.jpg?raw=true" width="250" />
 
 ---
