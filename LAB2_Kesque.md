@@ -1,4 +1,4 @@
-# 🎓 LAB2 - Saas Apache Pulsar™ with Kesque.com
+# 🎓 LAB2 - Apache Pulsar™ as a Service with Kesque.com
 
 <img src="https://static.kafkaesque.io/wp-content/uploads/2020/06/kesque_logo.svg" width="250" />
 
@@ -20,15 +20,21 @@ Register using existing account such as LinkedIn, Github, Twitter or create a ne
 
 As you have no tenant yet you will be redirected to the tenant creation page. 
 
-- For the tenant name you can pick what you like, I chose `kesque-astra-demo`, then **click `NEXT`**
+- For the tenant name you can pick what you like, I chose `kesque-astra-demo`, pick a name of your choice *(A tenant name must be unique in the data center so `kesque-astra-demo` cannot be reused)* 
+
+- **Click `NEXT`**
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-02-createtenant1.png?raw=true)
 
-- For the datacenter name **YOU MUST PICK `uswest2.aws`**, **click `NEXT`**
+- For the datacenter name I picked **`uswest2.aws`** but any datacenter name should work. As it is used in the connection URL we recommended you to pick the same. 
+
+- **Click `NEXT`**
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-03-createtenant2.png?raw=true)
 
-- Next screen will ask you to accept the general conditions by `checking the checkbox`. **click `NEXT`**
+- Next screen will ask you to accept the general conditions by `checking the checkbox`. 
+
+- **Click `NEXT`**
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-04-createtenant3.png?raw=true)
 
@@ -36,7 +42,7 @@ As you have no tenant yet you will be redirected to the tenant creation page.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-05-createtenant4.png?raw=true)
 
-- Once ready. you get the following page, **click `Let's GO`**
+- Once ready, you get the following page, **click `Let's GO`**
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-06-createtenant5.png?raw=true)
 
@@ -48,7 +54,7 @@ Let's open the different items in menu on the left to list which objects have be
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-07-dashboard.png?raw=true)
 
--  Click the item `Plans` in the left menu. It shows that we are using the free tier
+-  Click the item `Plans/Manage` in the left menu. It shows that we are using the free tier
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-08-plan.png?raw=true)
 
@@ -56,7 +62,7 @@ Let's open the different items in menu on the left to list which objects have be
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-09-cluster.png?raw=true)
 
--  Click the item `Namespaces` in the left menu. It shows the empty namespace `local-uswest2-aws` which is the concatenation of `local` and the name of your datacenter. `uswest2-aws`
+-  Click the item `Namespaces` in the left menu. It shows the empty namespace `local-uswest2-aws` which is the concatenation of `local` and the name of your datacenter `uswest2-aws`.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-10-namespace.png?raw=true)
 
@@ -120,7 +126,11 @@ We need you to execute a bit of Java, you need an IDE. We will use [Gitpod](http
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-1-home.png?raw=true)
 
-- In the left panel (EXPLORER) locate the file `application.properties` in folder `src/main/resources`. Open the file and replace the authentication token with the one you have in your clipboard (CTRL+V). **NOTE: If you used a different tenant name from the one provided in the example _"kesque-astra-demo"_ ensure you update the `kesque.tenant_name` property to reflect the name you chose otherwise the run application step will fail.**
+- In the left panel (EXPLORER) locate the file `application.properties` in folder `src/main/resources`. 
+
+- Open the file and replace the `authentication token` with the one you have in your clipboard (CTRL+V). 
+
+- Replace value of key `kesque.tenant_name` with the name of YOUR tenant. (`kesque-astra-demo` is MINE).
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-2-conf.png?raw=true)
 
@@ -196,7 +206,7 @@ We know messages are coming, it is now time to show them. To do so we will use..
 |---|---|
 | **PRODUCER TOPIC** | `astra` |
 | **NAMESPACE** | `local-uswest2-aws` |
-| **SUBSCRIPTION NAME** | `client-ui` |
+| **SUBSCRIPTION NAME** | `tc1-sub` |
 | **TOPIC TYPE** | `persistent` |
 | **CONSUMER TOPIC** | `astra` |
 | **SUBSCRIPTION TYPE** | `shared` |
@@ -226,6 +236,7 @@ Now let's go back to `JAVA`. Good news everything is wired for you.
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-5-newterminal.png?raw=true)
 
 - Make sure your are in the expected directory by executing the following command
+
 ```
 cd /workspace/workshop-pulsar/pulsar-demo
 ```
@@ -238,11 +249,11 @@ mvn exec:java -Dexec.mainClass=com.datastax.pulsar.SimplePulsarConsumer
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-6-dual.png?raw=true)
 
-- Go back to Kesque UI, select `Topics` in the menu and look at the `astra` topics.
+- Go back to Kesque UI, select `Topics` in the menu and look at the `astra` topics. You can have 2 producers, 2 consumers if you kept the web client running.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-23-topic.png?raw=true)
 
-- In the astra topic view click **`DETAILS`**. Then look for tabs `Consumers` and `Subscriptions` it should look like this for the consumer:
+- In the astra topic view click **`DETAILS`**. Then look for tabs `Consumers` and `Subscriptions` it should look like this for the consumer. Again, uou may have 2 lines if the web client (tc1-sub) is still running.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/kesque-24-consumer.png?raw=true)
 
