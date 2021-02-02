@@ -21,15 +21,15 @@ You can either use another browser like Chrome of Firefox or disable your ad-blo
 Please give us a 👍 in the youtube chat when you are done.
 ```
 
-#### ✅ STEP 1: Open Scenario
+#### ✅ Open Scenario
 
-In a new tab (right-click or ctrl-click on Mac when opening the link) to open pulsar scenarios page [https://www.katacoda.com/datastax/courses/pulsar](https://www.katacoda.com/datastax/courses/pulsar) created by Datastax teams. There, select the first scenario. ***Getting Started with Apache Pulsar™*** by clicking on `Start Scenario` button.
+- Open the pulsar scenarios web page in a new tab of your browser (right-click or ctrl-click on Mac when opening the link) [https://www.katacoda.com/datastax/courses/pulsar](https://www.katacoda.com/datastax/courses/pulsar)
+
+- Select the first scenario. ***Getting Started with Apache Pulsar™*** by clicking on `Start Scenario` button.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-1.png?raw=true)
 
-*Click `Start Scenario` as shown with the arrow above*
-
-#### ✅ STEP 2: Start Scenario
+#### ✅ Start Scenario
 
 The scenario starts with a short overview and an estimate of the time needed here **15 minutes**. Click on the orange button `Start Scenario` at the bottom of the instructions.
 
@@ -37,7 +37,7 @@ The scenario starts with a short overview and an estimate of the time needed her
 
 *Click `START SCENARIO` as shown with the arrow above*
 
-#### ✅ STEP 3: Install Pulsar
+#### ✅ STEP 1: Install Pulsar
 
 Welcome to the first step of the Katacoda scenario **Install Pulsar**. You don't need to copy the commands. Click a command area on the left panel and it will be pasted in the terminal on the right panel (Magic !). 
 
@@ -47,7 +47,7 @@ After executing each command and **read related instructions** you can navigate 
 
 *Execute commands with a simple click*
 
-#### ✅ STEP 4: Configure Pulsar
+#### ✅ STEP 2: Configure Pulsar
 
 This screen will help you **Configure Pulsar** to fit the limitations of the Katacoda environment.
 
@@ -55,7 +55,7 @@ This screen will help you **Configure Pulsar** to fit the limitations of the Kat
 
 *Execute commands as shown above*
 
-#### ✅ STEP 5: Run Pulsar
+#### ✅ STEP 3: Run Pulsar
 
 In this **Run Pulsar** screen it is now time to start Pulsar. Please wait for Pulsar to fully start before clicking continue. You are allowed to make fun of people that do not read instructions in the youtube chat 🤭
 
@@ -63,7 +63,7 @@ In this **Run Pulsar** screen it is now time to start Pulsar. Please wait for Pu
 
 *Execute commands as shown above*
 
-#### ✅ STEP 6: Browse the Cluster
+#### ✅ STEP 4: Browse the Cluster
 
 Here you will use the `pulsar-admin` tool. Note that You will get some warning `Warning: Nashorn engine is planned to be removed from a future JDK release`, this is expected and not harmful. Nashorn is a javascript engine that have been introduced in JDK9 but will be deprecated. It is too hard to maintain as the ECMA script specifications move fast and `GraalVM'JS` implementation is fast enough. [source](https://jaxenter.com/nashorn-javascript-engine-deprecated-145320.html)
 
@@ -71,31 +71,31 @@ Here you will use the `pulsar-admin` tool. Note that You will get some warning `
 
 *Execute commands as shown above*
 
-#### ✅ STEP 7: Create a topic
+#### ✅ STEP 5: Create a topic
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-7.png?raw=true)
 
 *Execute commands as shown above*
 
-#### ✅ STEP 8: Create a Consumer
+#### ✅ STEP 6: Create a Consumer
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-8.png?raw=true)
 
 *Execute commands as shown above*
 
-#### ✅ STEP 9: Create a Producer
+#### ✅ STEP 7: Create a Producer
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-9.png?raw=true)
 
 *Execute commands as shown above*
 
-#### ✅ STEP 10: Send and received more messages
+#### ✅ STEP 8: Send and received more messages
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-10.png?raw=true)
 
 *Execute commands as shown above*
 
-#### ✅ STEP 11: End the Scenario
+#### ✅ End the Scenario
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-11.png?raw=true)
 
