@@ -1,3 +1,9 @@
+# 🎓 LAB4 - Streaming from Pulsar to Cassandra
+
+<img src="https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-00-logo.jpg?raw=true" width="250" />
+
+---
+
 #### ✅ STEP 1: Create a sink
 
 1. Select **`Sinks > Add`** in the menu on the left side
