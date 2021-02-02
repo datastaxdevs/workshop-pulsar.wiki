@@ -44,29 +44,38 @@ This key describes the mapping between Cassandra Table and pulsar Topic.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-05-addsink5.png?raw=true)
 
-This is a lot of steps ! This is what look like the form when you completed steps from **`6`** to **`12`**
+13. You can finally click **`ADD`** in the very bottom to create your sink.
+
+This is a lot of steps ! This is what look like the form when you completed steps from **`6`** to **`13`**
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-02-addsink2.png?raw=true)
 
-
 #### ✅ STEP 2: Check that the sink in working in **Kesque**
+
+- It will take a few seconds for the sink to start. You will first get a message `Sink successfully created` but running instances are still 0.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-06-created1.png?raw=true)
 
+- This is what it looks like when the sink has started. Instance is **`1`** and running is also **`1`**
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-07-created2.png?raw=true)
+
+- Now select tab **`Instances`** to see the details and number of messages that are processed in real time. `100` in the following screenshot
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-08-created3.png?raw=true)
 
 
-#### ✅ STEP 2: Check that the sink in working in **Astra**
+#### ✅ STEP 3: Check that the sink in working in **Astra**
+
+Alright ! This is now the moment of truth. Back to the CQL Console in Astra execute again the following statement:
+
+```sql
+select * from pulsar.products;
+```
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-09-astra.png?raw=true)
 
-
-#### ✅ STEP 3: Check Datastax Studio
-
-
-👏👏 Bravo ! 👏👏 This is it for `lab4. 
+👏👏 Et VOILA you now have messages coming into the table, congratulation ! 👏👏 This is the end of hands-on for today, hope you enjoyed we have more resources to share with you in the last section, see you there.
 
 <p align="center">
 <a href="https://github.com/DataStax-Academy/workshop-pulsar/wiki/LAB5_Resources">
