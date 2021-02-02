@@ -134,6 +134,31 @@ We need you to execute a bit of Java, you need an IDE. We will use [Gitpod](http
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/gitpod-2-conf.png?raw=true)
 
+Depending on the settings you provide you maybe have more keys to update like the `tenant_name` or the datacenter check instruction below.
+
+```properties
+# ---------------------------------------
+# Configuration of your Kesque tenant
+# ---------------------------------------
+
+# BE GENTLE WITH THE FREE TIER
+demo.wait_between_message=1000
+
+# UPDATE THOSE KEYS IF YOU DID NOT PICK DATACENTER uswest2.aws
+kesque.service_url=pulsar+ssl://uswest2.aws.kafkaesque.io:6651
+kesque.namespace=local-uswest2-aws
+
+# UPDATE THIS KEY WITH THE NAME OF YOUR TENANT
+kesque.tenant_name=<your_tenant_name>
+
+# UPDATE THIS KEY WITH YOUR AUTHENTICATIONT TOKEN
+kesque.authentication_token=<your_token>
+
+# Update this key if you used a different topic name
+kesque.topic_name=astra
+
+```
+
 Open the class `com.datastax.pulsar.SimplePulsarProducer` and check that the code matches the sample code provided in the user interface. You might notice multiple differences:
 
 - We load properties into an object called `DemoKesqueConfiguration`. It can be reused in the multiple code samples we will execute.
