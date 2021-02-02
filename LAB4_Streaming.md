@@ -34,19 +34,22 @@ This key describes the mapping between Cassandra Table and pulsar Topic.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-03-addsink3.png?raw=true)
 
-9. Create key **`ignoreErrors`** with the value `ALL` and then click **`ADD KEY`**. If a message does not match with the expecting schema/mapping the subscription Pulsar => Cassandra will loop on this message by default *(idea is to not loose messages)*. Here in dev we can afford raising errors.
+10. Create key **`ignoreErrors`** with the value `ALL` and then click **`ADD KEY`**. If a message does not match with the expecting schema/mapping the subscription Pulsar => Cassandra will loop on this message by default *(idea is to not loose messages)*. Here in dev we can afford raising errors.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-04-addsink4.png?raw=true)
 
-9. Disable Auto Ack
+11. Below the custom keys table locate the check box **`Auto Ack`** ans disable it.
 
-10. Provide Topic name
-
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-02-addsink2.png?raw=true)
+12. In the **Input Topics (at least one) section change default **Topic** value from *cassandra-enhancedSink-input* to **`astra`**. You do not need to change the namespace, simply click **`ADD TOPIC`**.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-05-addsink5.png?raw=true)
 
+This is a lot of steps ! This is what look like the form when you completed steps from **`6`** to **`12`**
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-02-addsink2.png?raw=true)
+
+
+#### ✅ STEP 2: Check that the sink in working in **Kesque**
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-06-created1.png?raw=true)
 
@@ -54,7 +57,8 @@ This key describes the mapping between Cassandra Table and pulsar Topic.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-08-created3.png?raw=true)
 
-#### ✅ STEP 2: Validate data is in the DB
+
+#### ✅ STEP 2: Check that the sink in working in **Astra**
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-09-astra.png?raw=true)
 
