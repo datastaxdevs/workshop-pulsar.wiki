@@ -23,8 +23,8 @@
 
 **📊 [IV - Event Streaming](LAB4_Streaming)**
 1. [Create a sink](LAB4_Streaming#-step-1-create-a-sink)
-2. [Check result in Astra](LAB4_Streaming#-step-2-validate-data-is-in-the-db)
-3. [Check result in Studio](LAB4_Streaming#-step-3-check-datastax-studio)
+2. [Check sink in Kesque](LAB4_Streaming##-step-2-check-that-the-sink-in-working-in-kesque)
+3. [Check sink in Astra](#-step-3-check-that-the-sink-in-working-in-astra)
 
 **🛠️ [V - Resources](LAB5_Resources)**
 1. [Slides](#)
