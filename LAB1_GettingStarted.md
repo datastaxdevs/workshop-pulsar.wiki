@@ -41,7 +41,7 @@ The scenario starts with a short overview and an estimate of the time needed her
 
 Welcome to the first step of the Katacoda scenario **Install Pulsar**. You don't need to copy the commands. Click a command area on the left panel and it will be pasted in the terminal on the right panel (Magic !). 
 
-After executing each command and **read related instructions** you can navigate to the next phase by clicking `CONTINUE`.
+After executing each command and **read related instructions** you can navigate to the next phase by clicking `CONTINUE`. During this step 1 you will download the [distribution 2.6.2](https://archive.apache.org/dist/pulsar/pulsar-2.6.2/apache-pulsar-2.6.2-bin.tar.gz) of Pulsar using linux command [wget](https://www.tutorialspoint.com/unix_commands/wget.htm). Then, you will untar the archive using linux command [tar](https://www.tutorialspoint.com/unix_commands/tar.htm)
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-3.png?raw=true)
 
