@@ -2,7 +2,7 @@
 
 ### 🖥️ Slides
 
-TBD
+[📁 Presentation](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/pulsar_presentation.pdf)
 
 ### ✋ Let's keep in touch
 
