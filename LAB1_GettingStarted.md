@@ -23,9 +23,15 @@ Please give us a 👍 in the youtube chat when you are done.
 
 #### ✅ Open Scenario
 
-- Open the pulsar scenarios web page in a new tab of your browser (right-click or ctrl-click on Mac when opening the link) [https://www.katacoda.com/datastax/courses/pulsar](https://www.katacoda.com/datastax/courses/pulsar)
+- Open the pulsar scenarios web page in a new tab of your browser (right-click or ctrl-click on Mac when opening the link) [https://www.katacoda.com/datastax/training/pulsar-04](https://www.katacoda.com/datastax/training/pulsar-04)
 
 - Select the first scenario. ***Getting Started with Apache Pulsar™*** by clicking on `Start Scenario` button.
+
+
+```
+ℹ️ Information:
+You may see less scenarios than the following screenshot in your UI. The reason is we have provided dedicated infrastructure for this live workshop on dedicated scenarios.
+```
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/katacoda-scenario-1.png?raw=true)
 
