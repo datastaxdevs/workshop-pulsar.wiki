@@ -18,21 +18,21 @@ TBD
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-02-academy.png?raw=true)
 
-### Let's keep in touch
+### ✋ Let's keep in touch
 
 - #### Datastaxdevs [Youtube Channel](https://www.youtube.com/c/DataStaxDevs/featured)
 
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-06-youtube.pmg?raw=true)
-
-- #### Register to the [mailing list]() to get notified each time
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-06-youtube.png?raw=true)
  
 - #### Datastax [Workshop Page](https://www.datastax.com/workshops)
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-04-workshops.png?raw=true)
 
-- #### Discord [bit.ly/cassandra-workshop]
+- #### Discord `The Fellowship of the Rings` [bit.ly/cassandra-workshop]([bit.ly/cassandra-workshop])
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-05-discord.png?raw=true)
+
+- #### Register to the [mailing list]() to get notified each time
 
 - #### Share on social media
 
