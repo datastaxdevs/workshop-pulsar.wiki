@@ -28,8 +28,8 @@
 
 **🛠️ [V - Resources](LAB5_Resources)**
 1. [Slides](LAB5_Resources#%EF%B8%8F-slides)
-2. [Keep Learning](LAB5_Resources#-lets-keep-in-touch)
-3. [Keep in touch](LAB5_Resources#-keep-learning)
+2. [Keep in touch](LAB5_Resources#-keep-learning)
+3. [Keep Learning](LAB5_Resources#-lets-keep-in-touch)
 
 
 
