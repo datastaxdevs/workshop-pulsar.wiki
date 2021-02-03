@@ -1,10 +1,12 @@
-# 📜  Extra Resources an links
+# 📜  Extra Resources and links
 
 ### 🖥️ Slides
 
 [📁 Presentation](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/pulsar_presentation.pdf)
 
 ### ✋ Let's keep in touch
+
+#### 👨 Workshop Author [Cédrick Lunven](https://www.linkedin.com/in/clunven/)
 
 #### 🔗 Datastaxdevs [Youtube Channel](https://www.youtube.com/c/DataStaxDevs/featured)
 
