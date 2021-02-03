@@ -40,6 +40,8 @@
 
 #### 🔗 Katacoda [https://www.katacoda.com/datastax](https://www.katacoda.com/datastax)
 
+You can find the scenarios we used in this workshop in our [Pulsar course](https://katacoda.com/datastax/courses/pulsar)
+
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-03-katacoda.png?raw=true)
 
 #### 🔗 DataStax Academy [https://academy.datastax.com](https://academy.datastax.com)
