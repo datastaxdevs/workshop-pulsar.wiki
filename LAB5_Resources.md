@@ -21,7 +21,7 @@
 
 - #### Share on social media
 
-<a href="https://twitter.com/intent/tweet?url=https://www.youtube.com/watch?v=nF502PmFi_w&text=I attended a great workshop with tons of labs with @spyced and @clunven connecting Apache @cassandra to Apache @apache_pulsar  check the recording on @DataStaxDevs youtube channel https://www.youtube.com/watch?v=nF502PmFi_w #Datastax "><img src="https://github.com/DataStax-Academy/battlestax/raw/master/tutorial/share-twitter.png"/></a>
+<a href="https://twitter.com/intent/tweet?url=https://www.youtube.com/watch?v=nF502PmFi_w&text=I attended a great workshop with tons of labs with @spyced and @clunven connecting Apache @cassandra to Apache @apache_pulsar  check the recording on @DataStaxDevs youtube channel #Datastax "><img src="https://github.com/DataStax-Academy/battlestax/raw/master/tutorial/share-twitter.png"/></a>
 
 <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://www.youtube.com/watch?v=nF502PmFi_w&title=&summary=I attended a great workshop with tons of labs with @spyced and @clunven connecting Apache @cassandra to Apache @apache_pulsar  check the recording on @DataStaxDevs youtube channel https://www.youtube.com/watch?v=nF502PmFi_w #Datastax &source="><img src="https://github.com/DataStax-Academy/battlestax/raw/master/tutorial/share-linkedin.png"/></a>
 
