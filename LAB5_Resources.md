@@ -8,6 +8,8 @@
 
 #### 👨 Workshop Author [Cédrick Lunven](https://www.linkedin.com/in/clunven/)
 
+<img src="https://user-images.githubusercontent.com/1742301/106778212-01456100-6646-11eb-93f9-0cb848956206.png" width="200" height="200" />
+
 #### 🔗 Datastaxdevs [Youtube Channel](https://www.youtube.com/c/DataStaxDevs/featured)
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-06-youtube.png?raw=true)
