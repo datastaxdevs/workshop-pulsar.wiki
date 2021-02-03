@@ -4,24 +4,6 @@
 
 TBD
 
-### 🎓 Keep Learning
-
-#### 🔗 DataStax/dev [http://datastax.com/dev](http://datastax.com/dev)
-
-[![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-01-slashdev.png?raw=true)]((http://datastax.com/dev))
-
-#### 🔗 Katacoda [https://www.katacoda.com/datastax](https://www.katacoda.com/datastax)
-
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-03-katacoda.png?raw=true)
-
-#### 🔗 DataStax Academy [https://academy.datastax.com](https://academy.datastax.com)
-
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-02-academy.png?raw=true)
-
-#### 🔗 DataStax Community [https://community.datastax.com](https://community.datastax.com)
-
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-07-community.png?raw=true)
-
 ### ✋ Let's keep in touch
 
 #### 🔗 Datastaxdevs [Youtube Channel](https://www.youtube.com/c/DataStaxDevs/featured)
@@ -45,6 +27,24 @@ TBD
 <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://www.youtube.com/watch?v=nF502PmFi_w&title=&summary=I attended a great workshop with tons of labs with @spyced and @clunven connecting Apache @cassandra to Apache @apache_pulsar  check the recording on @DataStaxDevs youtube channel https://www.youtube.com/watch?v=nF502PmFi_w #Datastax &source="><img src="https://github.com/DataStax-Academy/battlestax/raw/master/tutorial/share-linkedin.png"/></a>
 
 <a href="https://www.facebook.com/sharer/sharer.php?u=https://www.youtube.com/watch?v=nF502PmFi_w"><img src="https://github.com/DataStax-Academy/battlestax/raw/master/tutorial/share-facebook.png"/></a>
+
+### 🎓 Keep Learning
+
+#### 🔗 DataStax/dev [http://datastax.com/dev](http://datastax.com/dev)
+
+[![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-01-slashdev.png?raw=true)]((http://datastax.com/dev))
+
+#### 🔗 Katacoda [https://www.katacoda.com/datastax](https://www.katacoda.com/datastax)
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-03-katacoda.png?raw=true)
+
+#### 🔗 DataStax Academy [https://academy.datastax.com](https://academy.datastax.com)
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-02-academy.png?raw=true)
+
+#### 🔗 DataStax Community [https://community.datastax.com](https://community.datastax.com)
+
+![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-07-community.png?raw=true)
 
 
 ## THE END
