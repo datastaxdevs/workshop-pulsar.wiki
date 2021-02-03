@@ -27,11 +27,9 @@
 3. [Check sink in Astra](#-step-3-check-that-the-sink-in-working-in-astra)
 
 **🛠️ [V - Resources](LAB5_Resources)**
-1. [Slides](#)
-2. [Datastax/dev](#)
-3. [DataStax Academy](#)
-4. [More Katacoda](#)
-5. [Stay connected](#)
+1. [Slides](LAB5_Resources#%EF%B8%8F-slides)
+2. [Keep Learning](LAB5_Resources#-lets-keep-in-touch)
+3. [Keep in touch](LAB5_Resources#-keep-learning)
 
 
 
