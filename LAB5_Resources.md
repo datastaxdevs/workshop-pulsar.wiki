@@ -6,9 +6,9 @@ TBD
 
 ### 🎓 Keep Learning
 
-- #### DataStax/dev [http://datastax.com/dev](http://datastax.com/dev)
+#### DataStax/dev [http://datastax.com/dev](http://datastax.com/dev)
 
-![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-01-slashdev.png?raw=true)
+[![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/resources-01-slashdev.png?raw=true)]((http://datastax.com/dev))
 
 - #### Katacoda [https://www.katacoda.com/datastax](https://www.katacoda.com/datastax)
 
