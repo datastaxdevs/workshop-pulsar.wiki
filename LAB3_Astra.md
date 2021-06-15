@@ -1,12 +1,12 @@
-# 🎓 LAB3 - Saas Apache Cassandra™ with ASTRA
+# 🎓 LAB3 - Saas Apache Cassandra™ with ASTRA DB
 
 <img src="https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-00-logo.jpg?raw=true" width="250" />
 
 ---
 
-#### ✅ STEP 1: Register to Astra Service
+#### ✅ STEP 1: Register to Astra DB Service
 
-`ASTRA` service is available at url [https://astra.datastax.com](https://dtsx.io/workshop). `ASTRA` is the simplest way to run Cassandra with zero operations at all - just push the button and get your cluster. `Astra` offers **5 Gb Tier Free Forever** and you **don't need a credit card** or anything to sign-up and use it. 
+`ASTRA DB` service is available at url [https://astra.datastax.com](https://dtsx.io/workshop). `ASTRA DB` is the simplest way to run Cassandra with zero operations at all - just push the button and get your cluster. `Astra DB` offers **5 Gb Tier Free Forever** and you **don't need a credit card** or anything to sign-up and use it. 
 
 - **Register (if needed) and Sign In to Astra** : You can use your `Github`, `Google` accounts or register with an `email`.
 Make sure to chose a password with minimum 8 characters, containing upper and lowercase letters, at least one number and special character
@@ -44,7 +44,7 @@ Make sure to chose a password with minimum 8 characters, containing upper and lo
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-05-createdb4.png?raw=true)
 
-- Select the `SUMMARY` tab to visualise all metadata of your Astra, Cassandra, instance.
+- Select the `SUMMARY` tab to visualise all metadata of your Astra DB, Cassandra, instance.
 
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/astra-06-summary.png?raw=true)
 
