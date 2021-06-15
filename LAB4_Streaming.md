@@ -13,9 +13,9 @@
 
 3. In field **`cloud.secureConnectBundle`** upload the secureBundle zip file **you downloaded on previous lab**.
 
-4. In field **`auth.username`** provide the astra user name **`astraUser`**
+4. In field **`auth.username`** provide the astra DB user name **`astraUser`**
 
-5. In field **`auth.password`** provide the astra user name **`astraPassword1`**
+5. In field **`auth.password`** provide the astra DB user name **`astraPassword1`**
 
 This is what the user interface looks like for those first fields. 
 
@@ -72,9 +72,9 @@ This is a lot of steps ! This is what look like the form when you completed step
 ![](https://github.com/DataStax-Academy/workshop-pulsar/blob/main/materials/img/streaming-08-created3.png?raw=true)
 
 
-#### ✅ STEP 3: Check that the sink in working in **Astra**
+#### ✅ STEP 3: Check that the sink in working in **Astra DB**
 
-Alright ! This is now the moment of truth. Back to the CQL Console in Astra execute again the following statement:
+Alright ! This is now the moment of truth. Back to the CQL Console in Astra DB execute again the following statement:
 
 ```sql
 select * from pulsar.products;
